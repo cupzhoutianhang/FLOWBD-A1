@@ -22,8 +22,8 @@
 1. **Download the skill package**
    ```bash
    # Clone this repository
-   git clone https://github.com/cupzhoutianhang/comsol-automation-skill.git
-   cd comsol-automation-skill
+   git clone https://github.com/cupzhoutianhang/FLOWBD-A1.git
+   cd FLOWBD-A1
 
    # Install COMSOL Automation Skill
    skills install comsol-automated-modeling.skill
@@ -133,7 +133,7 @@ python3 scripts/simulation_runner.py summary results
 ## 📁 Project Structure
 
 ```
-comsol-automation-skill/
+FLOWBD-A1/
 ├── 📦 comsol-automated-modeling.skill  # Ready-to-use package
 ├── 📝 SKILL.md                         # Core skill documentation
 ├── 📁 examples/                        # Ready-to-run examples
@@ -207,8 +207,8 @@ This project is licensed under the MIT License - see the `LICENSE` file for deta
 
 - 📧 Email: zhouth@cup.edu.cn
 - 🏫 Institution: China University of Petroleum (Beijing)
-- 🐛 Issues: [GitHub Issues](https://github.com/cupzhoutianhang/comsol-automation-skill/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/cupzhoutianhang/comsol-automation-skill/discussions)
+- 🐛 Issues: [GitHub Issues](https://github.com/cupzhoutianhang/FLOWBD-A1/issues)
+- 💬 Discussions: [GitHub Discussions](https://github.com/cupzhoutianhang/FLOWBD-A1/discussions)
 
 ## 🙏 Acknowledgments
 
@@ -221,7 +221,7 @@ This project is licensed under the MIT License - see the `LICENSE` file for deta
 **Developed by Zhou Tianhang, China University of Petroleum (Beijing)**
 
 ```bash
-git clone https://github.com/cupzhoutianhang/comsol-automation-skill.git
-cd comsol-automation-skill
+git clone https://github.com/cupzhoutianhang/FLOWBD-A1.git
+cd FLOWBD-A1
 skills install comsol-automated-modeling.skill
 ```

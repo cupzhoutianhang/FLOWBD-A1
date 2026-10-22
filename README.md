@@ -7,8 +7,8 @@
 中文稿《FLOWBD-A1辅助的铁铬液流电池自动建模与批量仿真》的图3—图7、统计指标和示例集中在 [paper/](paper/README.md)。
 
 ```bash
-git clone https://github.com/cupzhoutianhang/comsol-automation-skill.git
-cd comsol-automation-skill
+git clone https://github.com/cupzhoutianhang/FLOWBD-A1.git
+cd FLOWBD-A1
 python -m pip install -r paper/requirements.txt
 python paper/reproduce.py
 python -m unittest discover -s paper/tests -v

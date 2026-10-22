@@ -47,8 +47,8 @@ The COMSOL Automation Skill project by Zhou Tianhang at China University of Petr
 
 1. **Fork the Repository**
    ```bash
-   git clone https://github.com/your-username/comsol-automation-skill.git
-   cd comsol-automation-skill
+   git clone https://github.com/your-username/FLOWBD-A1.git
+   cd FLOWBD-A1
    ```
 
 2. **Set Up Development Environment**

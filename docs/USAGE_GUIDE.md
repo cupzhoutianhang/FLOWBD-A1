@@ -20,7 +20,7 @@ The COMSOL Automation Skill, developed by Zhou Tianhang at China University of P
 ```bash
 # Clone the repository
 git clone <repository-url>
-cd comsol-automation-skill
+cd FLOWBD-A1
 
 # Install dependencies
 pip install -r requirements.txt
