@@ -28,8 +28,8 @@ python -m unittest discover -s paper/tests -v
 | `skills/comsol-automated-modeling/` | 历史COMSOL模型操作脚本及相关说明 |
 | `docs/LEGACY_README.md` | 原版使用文档，供查阅旧流程 |
 
-本次发布验证的是CSV统计、绘图与任务清单示例。参考MPH的实际求解需要COMSOL及相关模块许可；历史自动化脚本未在本次发布中做COMSOL集成测试。完整FLOWBD-A1宿主和MCP服务实现不在本次公开材料中；Search对照表尚无外部文献配对结果。请按各目录说明区分统计复算、配置示例与真实求解。
+运行方式、依赖和数据字段见各目录说明。参考MPH的实际求解需要COMSOL及相关模块许可。
 
 ## 固定版本与许可
 
-论文配套材料的固定标签为 `paper-repro-2026-10-22`。文件校验清单见 [paper/manifest.json](paper/manifest.json)，数据口径见 [数据说明](paper/data/README.md)。代码采用根目录MIT许可证；COMSOL软件与许可文件不属于仓库内容。
+论文配套材料的固定标签为 `paper-repro-2026-10-22-r2`。文件校验清单见 [paper/manifest.json](paper/manifest.json)，数据口径见 [数据说明](paper/data/README.md)。代码采用根目录MIT许可证；COMSOL软件与许可文件不属于仓库内容。

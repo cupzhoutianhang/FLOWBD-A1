@@ -55,7 +55,7 @@ python paper/plan_cases.py
 
 实际求解需要自行安装并获得COMSOL及模型所需模块的许可。在COMSOL 6.3中打开 `models/iron_chromium_interdigitated_reference.mph`，核对参数、几何选择、网格、研究步和结果定义后运行。模型中 `W_ch` 表示流道深度，`U` 表示体积流量；此映射只适用于本参考文件。已有批量模型操作代码保留于仓库根目录的 `skills/comsol-automated-modeling/scripts/`，其历史说明见 `docs/LEGACY_README.md`。
 
-参考模型的配置和适用范围见 [MODEL_NOTES.md](MODEL_NOTES.md)，数据字段与统计口径见 [data/README.md](data/README.md)。本次发布已测试CSV复算和工况清单导出，未重新执行COMSOL批量求解；旧自动化脚本未在此次发布中做许可环境的集成测试。完整FLOWBD-A1宿主、LLM服务配置和MCP服务实现不在本次公开文件中，因此不能仅凭本目录复现完整智能体系统。
+参考模型的配置和适用范围见 [MODEL_NOTES.md](MODEL_NOTES.md)，数据字段与统计口径见 [data/README.md](data/README.md)。
 
 ## Search与外部文献对比
 
@@ -73,4 +73,4 @@ python paper/plan_cases.py
 
 ## 引用与版本
 
-本文对应发布标签为 `paper-repro-2026-10-22`。引用时请注明仓库地址、该标签及访问日期。论文图1、图2为另外绘制的流程示意，不由本数据绘图入口生成。代码遵循仓库根目录MIT许可证；运行COMSOL需要独立许可，仓库不包含COMSOL软件或许可文件。
+本文对应发布标签为 `paper-repro-2026-10-22-r2`。引用时请注明仓库地址、该标签及访问日期。论文图1、图2为另外绘制的流程示意，不由本数据绘图入口生成。代码遵循仓库根目录MIT许可证；运行COMSOL需要独立许可，仓库不包含COMSOL软件或许可文件。
