@@ -1,0 +1,8 @@
+{
+  "template_model": "../models/iron_chromium_interdigitated_reference.mph",
+  "parameters": {
+    "W_ch": {"values": [1.4], "unit": "mm"},
+    "U": {"values": [10, 25, 40], "unit": "mL/min"}
+  },
+  "note": "W_ch is channel depth and U is volume flow in this specific reference model. Exported status is pending; inspect boundary selections and study settings before solving."
+}

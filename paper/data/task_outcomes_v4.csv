@@ -1,0 +1,1441 @@
+﻿method,task_type,round,task,valid
+GUI,Full model,1,1,1
+GUI,Full model,1,2,1
+GUI,Full model,1,3,1
+GUI,Full model,1,4,1
+GUI,Full model,1,5,1
+GUI,Full model,1,6,1
+GUI,Full model,1,7,1
+GUI,Full model,1,8,1
+GUI,Full model,1,9,1
+GUI,Full model,1,10,1
+GUI,Full model,2,1,1
+GUI,Full model,2,2,1
+GUI,Full model,2,3,1
+GUI,Full model,2,4,1
+GUI,Full model,2,5,1
+GUI,Full model,2,6,1
+GUI,Full model,2,7,1
+GUI,Full model,2,8,1
+GUI,Full model,2,9,0
+GUI,Full model,2,10,0
+GUI,Full model,3,1,1
+GUI,Full model,3,2,1
+GUI,Full model,3,3,1
+GUI,Full model,3,4,1
+GUI,Full model,3,5,1
+GUI,Full model,3,6,1
+GUI,Full model,3,7,1
+GUI,Full model,3,8,1
+GUI,Full model,3,9,0
+GUI,Full model,3,10,0
+GUI,Full model,4,1,1
+GUI,Full model,4,2,1
+GUI,Full model,4,3,1
+GUI,Full model,4,4,1
+GUI,Full model,4,5,1
+GUI,Full model,4,6,1
+GUI,Full model,4,7,1
+GUI,Full model,4,8,1
+GUI,Full model,4,9,1
+GUI,Full model,4,10,1
+GUI,Full model,5,1,1
+GUI,Full model,5,2,1
+GUI,Full model,5,3,1
+GUI,Full model,5,4,1
+GUI,Full model,5,5,1
+GUI,Full model,5,6,1
+GUI,Full model,5,7,1
+GUI,Full model,5,8,1
+GUI,Full model,5,9,1
+GUI,Full model,5,10,1
+GUI,Full model,6,1,1
+GUI,Full model,6,2,1
+GUI,Full model,6,3,1
+GUI,Full model,6,4,1
+GUI,Full model,6,5,1
+GUI,Full model,6,6,1
+GUI,Full model,6,7,1
+GUI,Full model,6,8,1
+GUI,Full model,6,9,0
+GUI,Full model,6,10,0
+GUI,Full model,7,1,1
+GUI,Full model,7,2,1
+GUI,Full model,7,3,1
+GUI,Full model,7,4,1
+GUI,Full model,7,5,1
+GUI,Full model,7,6,1
+GUI,Full model,7,7,1
+GUI,Full model,7,8,1
+GUI,Full model,7,9,1
+GUI,Full model,7,10,1
+GUI,Full model,8,1,1
+GUI,Full model,8,2,1
+GUI,Full model,8,3,1
+GUI,Full model,8,4,1
+GUI,Full model,8,5,1
+GUI,Full model,8,6,1
+GUI,Full model,8,7,1
+GUI,Full model,8,8,1
+GUI,Full model,8,9,1
+GUI,Full model,8,10,1
+GUI,Full model,9,1,1
+GUI,Full model,9,2,1
+GUI,Full model,9,3,1
+GUI,Full model,9,4,1
+GUI,Full model,9,5,1
+GUI,Full model,9,6,1
+GUI,Full model,9,7,1
+GUI,Full model,9,8,1
+GUI,Full model,9,9,1
+GUI,Full model,9,10,1
+GUI,Full model,10,1,1
+GUI,Full model,10,2,1
+GUI,Full model,10,3,1
+GUI,Full model,10,4,1
+GUI,Full model,10,5,1
+GUI,Full model,10,6,1
+GUI,Full model,10,7,1
+GUI,Full model,10,8,1
+GUI,Full model,10,9,1
+GUI,Full model,10,10,1
+GUI,Full model,11,1,1
+GUI,Full model,11,2,1
+GUI,Full model,11,3,1
+GUI,Full model,11,4,1
+GUI,Full model,11,5,1
+GUI,Full model,11,6,1
+GUI,Full model,11,7,1
+GUI,Full model,11,8,1
+GUI,Full model,11,9,1
+GUI,Full model,11,10,1
+GUI,Full model,12,1,1
+GUI,Full model,12,2,1
+GUI,Full model,12,3,1
+GUI,Full model,12,4,1
+GUI,Full model,12,5,1
+GUI,Full model,12,6,1
+GUI,Full model,12,7,1
+GUI,Full model,12,8,1
+GUI,Full model,12,9,1
+GUI,Full model,12,10,1
+GUI,Geometry,1,1,1
+GUI,Geometry,1,2,1
+GUI,Geometry,1,3,1
+GUI,Geometry,1,4,1
+GUI,Geometry,1,5,1
+GUI,Geometry,1,6,1
+GUI,Geometry,1,7,1
+GUI,Geometry,1,8,1
+GUI,Geometry,1,9,1
+GUI,Geometry,1,10,0
+GUI,Geometry,2,1,1
+GUI,Geometry,2,2,1
+GUI,Geometry,2,3,1
+GUI,Geometry,2,4,1
+GUI,Geometry,2,5,1
+GUI,Geometry,2,6,1
+GUI,Geometry,2,7,1
+GUI,Geometry,2,8,1
+GUI,Geometry,2,9,1
+GUI,Geometry,2,10,1
+GUI,Geometry,3,1,1
+GUI,Geometry,3,2,1
+GUI,Geometry,3,3,1
+GUI,Geometry,3,4,1
+GUI,Geometry,3,5,1
+GUI,Geometry,3,6,1
+GUI,Geometry,3,7,1
+GUI,Geometry,3,8,1
+GUI,Geometry,3,9,1
+GUI,Geometry,3,10,1
+GUI,Geometry,4,1,1
+GUI,Geometry,4,2,1
+GUI,Geometry,4,3,1
+GUI,Geometry,4,4,1
+GUI,Geometry,4,5,1
+GUI,Geometry,4,6,1
+GUI,Geometry,4,7,1
+GUI,Geometry,4,8,1
+GUI,Geometry,4,9,1
+GUI,Geometry,4,10,1
+GUI,Geometry,5,1,1
+GUI,Geometry,5,2,1
+GUI,Geometry,5,3,1
+GUI,Geometry,5,4,1
+GUI,Geometry,5,5,1
+GUI,Geometry,5,6,1
+GUI,Geometry,5,7,1
+GUI,Geometry,5,8,1
+GUI,Geometry,5,9,1
+GUI,Geometry,5,10,1
+GUI,Geometry,6,1,1
+GUI,Geometry,6,2,1
+GUI,Geometry,6,3,1
+GUI,Geometry,6,4,1
+GUI,Geometry,6,5,1
+GUI,Geometry,6,6,1
+GUI,Geometry,6,7,1
+GUI,Geometry,6,8,1
+GUI,Geometry,6,9,1
+GUI,Geometry,6,10,1
+GUI,Geometry,7,1,1
+GUI,Geometry,7,2,1
+GUI,Geometry,7,3,1
+GUI,Geometry,7,4,1
+GUI,Geometry,7,5,1
+GUI,Geometry,7,6,1
+GUI,Geometry,7,7,1
+GUI,Geometry,7,8,1
+GUI,Geometry,7,9,1
+GUI,Geometry,7,10,0
+GUI,Geometry,8,1,1
+GUI,Geometry,8,2,1
+GUI,Geometry,8,3,1
+GUI,Geometry,8,4,1
+GUI,Geometry,8,5,1
+GUI,Geometry,8,6,1
+GUI,Geometry,8,7,1
+GUI,Geometry,8,8,1
+GUI,Geometry,8,9,1
+GUI,Geometry,8,10,1
+GUI,Geometry,9,1,1
+GUI,Geometry,9,2,1
+GUI,Geometry,9,3,1
+GUI,Geometry,9,4,1
+GUI,Geometry,9,5,1
+GUI,Geometry,9,6,1
+GUI,Geometry,9,7,1
+GUI,Geometry,9,8,1
+GUI,Geometry,9,9,0
+GUI,Geometry,9,10,0
+GUI,Geometry,10,1,1
+GUI,Geometry,10,2,1
+GUI,Geometry,10,3,1
+GUI,Geometry,10,4,1
+GUI,Geometry,10,5,1
+GUI,Geometry,10,6,1
+GUI,Geometry,10,7,1
+GUI,Geometry,10,8,1
+GUI,Geometry,10,9,1
+GUI,Geometry,10,10,1
+GUI,Geometry,11,1,1
+GUI,Geometry,11,2,1
+GUI,Geometry,11,3,1
+GUI,Geometry,11,4,1
+GUI,Geometry,11,5,1
+GUI,Geometry,11,6,1
+GUI,Geometry,11,7,1
+GUI,Geometry,11,8,1
+GUI,Geometry,11,9,1
+GUI,Geometry,11,10,1
+GUI,Geometry,12,1,1
+GUI,Geometry,12,2,1
+GUI,Geometry,12,3,1
+GUI,Geometry,12,4,1
+GUI,Geometry,12,5,1
+GUI,Geometry,12,6,1
+GUI,Geometry,12,7,1
+GUI,Geometry,12,8,1
+GUI,Geometry,12,9,1
+GUI,Geometry,12,10,1
+GUI,Operating,1,1,1
+GUI,Operating,1,2,1
+GUI,Operating,1,3,1
+GUI,Operating,1,4,1
+GUI,Operating,1,5,1
+GUI,Operating,1,6,1
+GUI,Operating,1,7,1
+GUI,Operating,1,8,1
+GUI,Operating,1,9,1
+GUI,Operating,1,10,1
+GUI,Operating,2,1,1
+GUI,Operating,2,2,1
+GUI,Operating,2,3,1
+GUI,Operating,2,4,1
+GUI,Operating,2,5,1
+GUI,Operating,2,6,1
+GUI,Operating,2,7,1
+GUI,Operating,2,8,1
+GUI,Operating,2,9,1
+GUI,Operating,2,10,1
+GUI,Operating,3,1,1
+GUI,Operating,3,2,1
+GUI,Operating,3,3,1
+GUI,Operating,3,4,1
+GUI,Operating,3,5,1
+GUI,Operating,3,6,1
+GUI,Operating,3,7,1
+GUI,Operating,3,8,1
+GUI,Operating,3,9,1
+GUI,Operating,3,10,1
+GUI,Operating,4,1,1
+GUI,Operating,4,2,1
+GUI,Operating,4,3,1
+GUI,Operating,4,4,1
+GUI,Operating,4,5,1
+GUI,Operating,4,6,1
+GUI,Operating,4,7,1
+GUI,Operating,4,8,1
+GUI,Operating,4,9,1
+GUI,Operating,4,10,1
+GUI,Operating,5,1,1
+GUI,Operating,5,2,1
+GUI,Operating,5,3,1
+GUI,Operating,5,4,1
+GUI,Operating,5,5,1
+GUI,Operating,5,6,1
+GUI,Operating,5,7,1
+GUI,Operating,5,8,1
+GUI,Operating,5,9,1
+GUI,Operating,5,10,1
+GUI,Operating,6,1,1
+GUI,Operating,6,2,1
+GUI,Operating,6,3,1
+GUI,Operating,6,4,1
+GUI,Operating,6,5,1
+GUI,Operating,6,6,1
+GUI,Operating,6,7,1
+GUI,Operating,6,8,1
+GUI,Operating,6,9,1
+GUI,Operating,6,10,1
+GUI,Operating,7,1,1
+GUI,Operating,7,2,1
+GUI,Operating,7,3,1
+GUI,Operating,7,4,1
+GUI,Operating,7,5,1
+GUI,Operating,7,6,1
+GUI,Operating,7,7,1
+GUI,Operating,7,8,1
+GUI,Operating,7,9,1
+GUI,Operating,7,10,1
+GUI,Operating,8,1,1
+GUI,Operating,8,2,1
+GUI,Operating,8,3,1
+GUI,Operating,8,4,1
+GUI,Operating,8,5,1
+GUI,Operating,8,6,1
+GUI,Operating,8,7,1
+GUI,Operating,8,8,1
+GUI,Operating,8,9,1
+GUI,Operating,8,10,1
+GUI,Operating,9,1,1
+GUI,Operating,9,2,1
+GUI,Operating,9,3,1
+GUI,Operating,9,4,1
+GUI,Operating,9,5,1
+GUI,Operating,9,6,1
+GUI,Operating,9,7,1
+GUI,Operating,9,8,1
+GUI,Operating,9,9,1
+GUI,Operating,9,10,1
+GUI,Operating,10,1,1
+GUI,Operating,10,2,1
+GUI,Operating,10,3,1
+GUI,Operating,10,4,1
+GUI,Operating,10,5,1
+GUI,Operating,10,6,1
+GUI,Operating,10,7,1
+GUI,Operating,10,8,1
+GUI,Operating,10,9,1
+GUI,Operating,10,10,1
+GUI,Operating,11,1,1
+GUI,Operating,11,2,1
+GUI,Operating,11,3,1
+GUI,Operating,11,4,1
+GUI,Operating,11,5,1
+GUI,Operating,11,6,1
+GUI,Operating,11,7,1
+GUI,Operating,11,8,1
+GUI,Operating,11,9,1
+GUI,Operating,11,10,1
+GUI,Operating,12,1,1
+GUI,Operating,12,2,1
+GUI,Operating,12,3,1
+GUI,Operating,12,4,1
+GUI,Operating,12,5,1
+GUI,Operating,12,6,1
+GUI,Operating,12,7,1
+GUI,Operating,12,8,1
+GUI,Operating,12,9,1
+GUI,Operating,12,10,1
+GUI,Output change,1,1,1
+GUI,Output change,1,2,1
+GUI,Output change,1,3,1
+GUI,Output change,1,4,1
+GUI,Output change,1,5,1
+GUI,Output change,1,6,1
+GUI,Output change,1,7,1
+GUI,Output change,1,8,1
+GUI,Output change,1,9,1
+GUI,Output change,1,10,0
+GUI,Output change,2,1,1
+GUI,Output change,2,2,1
+GUI,Output change,2,3,1
+GUI,Output change,2,4,1
+GUI,Output change,2,5,1
+GUI,Output change,2,6,1
+GUI,Output change,2,7,1
+GUI,Output change,2,8,1
+GUI,Output change,2,9,1
+GUI,Output change,2,10,0
+GUI,Output change,3,1,1
+GUI,Output change,3,2,1
+GUI,Output change,3,3,1
+GUI,Output change,3,4,1
+GUI,Output change,3,5,1
+GUI,Output change,3,6,1
+GUI,Output change,3,7,1
+GUI,Output change,3,8,1
+GUI,Output change,3,9,0
+GUI,Output change,3,10,0
+GUI,Output change,4,1,1
+GUI,Output change,4,2,1
+GUI,Output change,4,3,1
+GUI,Output change,4,4,1
+GUI,Output change,4,5,1
+GUI,Output change,4,6,1
+GUI,Output change,4,7,1
+GUI,Output change,4,8,1
+GUI,Output change,4,9,1
+GUI,Output change,4,10,0
+GUI,Output change,5,1,1
+GUI,Output change,5,2,1
+GUI,Output change,5,3,1
+GUI,Output change,5,4,1
+GUI,Output change,5,5,1
+GUI,Output change,5,6,1
+GUI,Output change,5,7,1
+GUI,Output change,5,8,1
+GUI,Output change,5,9,1
+GUI,Output change,5,10,1
+GUI,Output change,6,1,1
+GUI,Output change,6,2,1
+GUI,Output change,6,3,1
+GUI,Output change,6,4,1
+GUI,Output change,6,5,1
+GUI,Output change,6,6,1
+GUI,Output change,6,7,1
+GUI,Output change,6,8,1
+GUI,Output change,6,9,1
+GUI,Output change,6,10,1
+GUI,Output change,7,1,1
+GUI,Output change,7,2,1
+GUI,Output change,7,3,1
+GUI,Output change,7,4,1
+GUI,Output change,7,5,1
+GUI,Output change,7,6,1
+GUI,Output change,7,7,1
+GUI,Output change,7,8,1
+GUI,Output change,7,9,0
+GUI,Output change,7,10,0
+GUI,Output change,8,1,1
+GUI,Output change,8,2,1
+GUI,Output change,8,3,1
+GUI,Output change,8,4,1
+GUI,Output change,8,5,1
+GUI,Output change,8,6,1
+GUI,Output change,8,7,1
+GUI,Output change,8,8,1
+GUI,Output change,8,9,1
+GUI,Output change,8,10,1
+GUI,Output change,9,1,1
+GUI,Output change,9,2,1
+GUI,Output change,9,3,1
+GUI,Output change,9,4,1
+GUI,Output change,9,5,1
+GUI,Output change,9,6,1
+GUI,Output change,9,7,1
+GUI,Output change,9,8,1
+GUI,Output change,9,9,1
+GUI,Output change,9,10,1
+GUI,Output change,10,1,1
+GUI,Output change,10,2,1
+GUI,Output change,10,3,1
+GUI,Output change,10,4,1
+GUI,Output change,10,5,1
+GUI,Output change,10,6,1
+GUI,Output change,10,7,1
+GUI,Output change,10,8,1
+GUI,Output change,10,9,0
+GUI,Output change,10,10,0
+GUI,Output change,11,1,1
+GUI,Output change,11,2,1
+GUI,Output change,11,3,1
+GUI,Output change,11,4,1
+GUI,Output change,11,5,1
+GUI,Output change,11,6,1
+GUI,Output change,11,7,1
+GUI,Output change,11,8,1
+GUI,Output change,11,9,1
+GUI,Output change,11,10,1
+GUI,Output change,12,1,1
+GUI,Output change,12,2,1
+GUI,Output change,12,3,1
+GUI,Output change,12,4,1
+GUI,Output change,12,5,1
+GUI,Output change,12,6,1
+GUI,Output change,12,7,1
+GUI,Output change,12,8,1
+GUI,Output change,12,9,1
+GUI,Output change,12,10,1
+Fixed script,Full model,1,1,1
+Fixed script,Full model,1,2,1
+Fixed script,Full model,1,3,1
+Fixed script,Full model,1,4,1
+Fixed script,Full model,1,5,1
+Fixed script,Full model,1,6,1
+Fixed script,Full model,1,7,1
+Fixed script,Full model,1,8,0
+Fixed script,Full model,1,9,0
+Fixed script,Full model,1,10,0
+Fixed script,Full model,2,1,1
+Fixed script,Full model,2,2,1
+Fixed script,Full model,2,3,1
+Fixed script,Full model,2,4,1
+Fixed script,Full model,2,5,1
+Fixed script,Full model,2,6,1
+Fixed script,Full model,2,7,1
+Fixed script,Full model,2,8,1
+Fixed script,Full model,2,9,0
+Fixed script,Full model,2,10,0
+Fixed script,Full model,3,1,1
+Fixed script,Full model,3,2,1
+Fixed script,Full model,3,3,1
+Fixed script,Full model,3,4,0
+Fixed script,Full model,3,5,0
+Fixed script,Full model,3,6,0
+Fixed script,Full model,3,7,0
+Fixed script,Full model,3,8,0
+Fixed script,Full model,3,9,0
+Fixed script,Full model,3,10,0
+Fixed script,Full model,4,1,1
+Fixed script,Full model,4,2,1
+Fixed script,Full model,4,3,1
+Fixed script,Full model,4,4,1
+Fixed script,Full model,4,5,1
+Fixed script,Full model,4,6,1
+Fixed script,Full model,4,7,1
+Fixed script,Full model,4,8,0
+Fixed script,Full model,4,9,0
+Fixed script,Full model,4,10,0
+Fixed script,Full model,5,1,1
+Fixed script,Full model,5,2,1
+Fixed script,Full model,5,3,1
+Fixed script,Full model,5,4,1
+Fixed script,Full model,5,5,1
+Fixed script,Full model,5,6,1
+Fixed script,Full model,5,7,0
+Fixed script,Full model,5,8,0
+Fixed script,Full model,5,9,0
+Fixed script,Full model,5,10,0
+Fixed script,Full model,6,1,1
+Fixed script,Full model,6,2,1
+Fixed script,Full model,6,3,1
+Fixed script,Full model,6,4,1
+Fixed script,Full model,6,5,1
+Fixed script,Full model,6,6,1
+Fixed script,Full model,6,7,0
+Fixed script,Full model,6,8,0
+Fixed script,Full model,6,9,0
+Fixed script,Full model,6,10,0
+Fixed script,Full model,7,1,1
+Fixed script,Full model,7,2,1
+Fixed script,Full model,7,3,1
+Fixed script,Full model,7,4,1
+Fixed script,Full model,7,5,1
+Fixed script,Full model,7,6,0
+Fixed script,Full model,7,7,0
+Fixed script,Full model,7,8,0
+Fixed script,Full model,7,9,0
+Fixed script,Full model,7,10,0
+Fixed script,Full model,8,1,1
+Fixed script,Full model,8,2,1
+Fixed script,Full model,8,3,1
+Fixed script,Full model,8,4,1
+Fixed script,Full model,8,5,1
+Fixed script,Full model,8,6,1
+Fixed script,Full model,8,7,0
+Fixed script,Full model,8,8,0
+Fixed script,Full model,8,9,0
+Fixed script,Full model,8,10,0
+Fixed script,Full model,9,1,1
+Fixed script,Full model,9,2,1
+Fixed script,Full model,9,3,1
+Fixed script,Full model,9,4,1
+Fixed script,Full model,9,5,1
+Fixed script,Full model,9,6,1
+Fixed script,Full model,9,7,1
+Fixed script,Full model,9,8,1
+Fixed script,Full model,9,9,0
+Fixed script,Full model,9,10,0
+Fixed script,Full model,10,1,1
+Fixed script,Full model,10,2,1
+Fixed script,Full model,10,3,1
+Fixed script,Full model,10,4,1
+Fixed script,Full model,10,5,1
+Fixed script,Full model,10,6,1
+Fixed script,Full model,10,7,1
+Fixed script,Full model,10,8,1
+Fixed script,Full model,10,9,0
+Fixed script,Full model,10,10,0
+Fixed script,Full model,11,1,1
+Fixed script,Full model,11,2,1
+Fixed script,Full model,11,3,1
+Fixed script,Full model,11,4,1
+Fixed script,Full model,11,5,1
+Fixed script,Full model,11,6,1
+Fixed script,Full model,11,7,1
+Fixed script,Full model,11,8,0
+Fixed script,Full model,11,9,0
+Fixed script,Full model,11,10,0
+Fixed script,Full model,12,1,1
+Fixed script,Full model,12,2,1
+Fixed script,Full model,12,3,0
+Fixed script,Full model,12,4,0
+Fixed script,Full model,12,5,0
+Fixed script,Full model,12,6,0
+Fixed script,Full model,12,7,0
+Fixed script,Full model,12,8,0
+Fixed script,Full model,12,9,0
+Fixed script,Full model,12,10,0
+Fixed script,Geometry,1,1,1
+Fixed script,Geometry,1,2,1
+Fixed script,Geometry,1,3,1
+Fixed script,Geometry,1,4,1
+Fixed script,Geometry,1,5,1
+Fixed script,Geometry,1,6,1
+Fixed script,Geometry,1,7,1
+Fixed script,Geometry,1,8,1
+Fixed script,Geometry,1,9,0
+Fixed script,Geometry,1,10,0
+Fixed script,Geometry,2,1,1
+Fixed script,Geometry,2,2,1
+Fixed script,Geometry,2,3,1
+Fixed script,Geometry,2,4,1
+Fixed script,Geometry,2,5,1
+Fixed script,Geometry,2,6,1
+Fixed script,Geometry,2,7,1
+Fixed script,Geometry,2,8,1
+Fixed script,Geometry,2,9,0
+Fixed script,Geometry,2,10,0
+Fixed script,Geometry,3,1,1
+Fixed script,Geometry,3,2,1
+Fixed script,Geometry,3,3,1
+Fixed script,Geometry,3,4,1
+Fixed script,Geometry,3,5,1
+Fixed script,Geometry,3,6,1
+Fixed script,Geometry,3,7,1
+Fixed script,Geometry,3,8,1
+Fixed script,Geometry,3,9,0
+Fixed script,Geometry,3,10,0
+Fixed script,Geometry,4,1,1
+Fixed script,Geometry,4,2,1
+Fixed script,Geometry,4,3,1
+Fixed script,Geometry,4,4,1
+Fixed script,Geometry,4,5,1
+Fixed script,Geometry,4,6,1
+Fixed script,Geometry,4,7,1
+Fixed script,Geometry,4,8,1
+Fixed script,Geometry,4,9,0
+Fixed script,Geometry,4,10,0
+Fixed script,Geometry,5,1,1
+Fixed script,Geometry,5,2,1
+Fixed script,Geometry,5,3,1
+Fixed script,Geometry,5,4,1
+Fixed script,Geometry,5,5,1
+Fixed script,Geometry,5,6,1
+Fixed script,Geometry,5,7,1
+Fixed script,Geometry,5,8,1
+Fixed script,Geometry,5,9,0
+Fixed script,Geometry,5,10,0
+Fixed script,Geometry,6,1,1
+Fixed script,Geometry,6,2,1
+Fixed script,Geometry,6,3,1
+Fixed script,Geometry,6,4,1
+Fixed script,Geometry,6,5,1
+Fixed script,Geometry,6,6,1
+Fixed script,Geometry,6,7,1
+Fixed script,Geometry,6,8,0
+Fixed script,Geometry,6,9,0
+Fixed script,Geometry,6,10,0
+Fixed script,Geometry,7,1,1
+Fixed script,Geometry,7,2,1
+Fixed script,Geometry,7,3,1
+Fixed script,Geometry,7,4,1
+Fixed script,Geometry,7,5,1
+Fixed script,Geometry,7,6,1
+Fixed script,Geometry,7,7,1
+Fixed script,Geometry,7,8,1
+Fixed script,Geometry,7,9,1
+Fixed script,Geometry,7,10,0
+Fixed script,Geometry,8,1,1
+Fixed script,Geometry,8,2,1
+Fixed script,Geometry,8,3,1
+Fixed script,Geometry,8,4,1
+Fixed script,Geometry,8,5,1
+Fixed script,Geometry,8,6,1
+Fixed script,Geometry,8,7,1
+Fixed script,Geometry,8,8,1
+Fixed script,Geometry,8,9,1
+Fixed script,Geometry,8,10,1
+Fixed script,Geometry,9,1,1
+Fixed script,Geometry,9,2,1
+Fixed script,Geometry,9,3,1
+Fixed script,Geometry,9,4,1
+Fixed script,Geometry,9,5,1
+Fixed script,Geometry,9,6,1
+Fixed script,Geometry,9,7,0
+Fixed script,Geometry,9,8,0
+Fixed script,Geometry,9,9,0
+Fixed script,Geometry,9,10,0
+Fixed script,Geometry,10,1,1
+Fixed script,Geometry,10,2,1
+Fixed script,Geometry,10,3,1
+Fixed script,Geometry,10,4,1
+Fixed script,Geometry,10,5,1
+Fixed script,Geometry,10,6,1
+Fixed script,Geometry,10,7,1
+Fixed script,Geometry,10,8,0
+Fixed script,Geometry,10,9,0
+Fixed script,Geometry,10,10,0
+Fixed script,Geometry,11,1,1
+Fixed script,Geometry,11,2,1
+Fixed script,Geometry,11,3,1
+Fixed script,Geometry,11,4,1
+Fixed script,Geometry,11,5,1
+Fixed script,Geometry,11,6,1
+Fixed script,Geometry,11,7,1
+Fixed script,Geometry,11,8,0
+Fixed script,Geometry,11,9,0
+Fixed script,Geometry,11,10,0
+Fixed script,Geometry,12,1,1
+Fixed script,Geometry,12,2,1
+Fixed script,Geometry,12,3,1
+Fixed script,Geometry,12,4,1
+Fixed script,Geometry,12,5,1
+Fixed script,Geometry,12,6,1
+Fixed script,Geometry,12,7,1
+Fixed script,Geometry,12,8,1
+Fixed script,Geometry,12,9,1
+Fixed script,Geometry,12,10,0
+Fixed script,Operating,1,1,1
+Fixed script,Operating,1,2,1
+Fixed script,Operating,1,3,1
+Fixed script,Operating,1,4,1
+Fixed script,Operating,1,5,1
+Fixed script,Operating,1,6,1
+Fixed script,Operating,1,7,1
+Fixed script,Operating,1,8,1
+Fixed script,Operating,1,9,1
+Fixed script,Operating,1,10,1
+Fixed script,Operating,2,1,1
+Fixed script,Operating,2,2,1
+Fixed script,Operating,2,3,1
+Fixed script,Operating,2,4,1
+Fixed script,Operating,2,5,1
+Fixed script,Operating,2,6,1
+Fixed script,Operating,2,7,1
+Fixed script,Operating,2,8,1
+Fixed script,Operating,2,9,1
+Fixed script,Operating,2,10,1
+Fixed script,Operating,3,1,1
+Fixed script,Operating,3,2,1
+Fixed script,Operating,3,3,1
+Fixed script,Operating,3,4,1
+Fixed script,Operating,3,5,1
+Fixed script,Operating,3,6,1
+Fixed script,Operating,3,7,1
+Fixed script,Operating,3,8,1
+Fixed script,Operating,3,9,1
+Fixed script,Operating,3,10,0
+Fixed script,Operating,4,1,1
+Fixed script,Operating,4,2,1
+Fixed script,Operating,4,3,1
+Fixed script,Operating,4,4,1
+Fixed script,Operating,4,5,1
+Fixed script,Operating,4,6,1
+Fixed script,Operating,4,7,1
+Fixed script,Operating,4,8,1
+Fixed script,Operating,4,9,1
+Fixed script,Operating,4,10,1
+Fixed script,Operating,5,1,1
+Fixed script,Operating,5,2,1
+Fixed script,Operating,5,3,1
+Fixed script,Operating,5,4,1
+Fixed script,Operating,5,5,1
+Fixed script,Operating,5,6,1
+Fixed script,Operating,5,7,1
+Fixed script,Operating,5,8,1
+Fixed script,Operating,5,9,0
+Fixed script,Operating,5,10,0
+Fixed script,Operating,6,1,1
+Fixed script,Operating,6,2,1
+Fixed script,Operating,6,3,1
+Fixed script,Operating,6,4,1
+Fixed script,Operating,6,5,1
+Fixed script,Operating,6,6,1
+Fixed script,Operating,6,7,1
+Fixed script,Operating,6,8,1
+Fixed script,Operating,6,9,1
+Fixed script,Operating,6,10,1
+Fixed script,Operating,7,1,1
+Fixed script,Operating,7,2,1
+Fixed script,Operating,7,3,1
+Fixed script,Operating,7,4,1
+Fixed script,Operating,7,5,1
+Fixed script,Operating,7,6,1
+Fixed script,Operating,7,7,1
+Fixed script,Operating,7,8,1
+Fixed script,Operating,7,9,1
+Fixed script,Operating,7,10,1
+Fixed script,Operating,8,1,1
+Fixed script,Operating,8,2,1
+Fixed script,Operating,8,3,1
+Fixed script,Operating,8,4,1
+Fixed script,Operating,8,5,1
+Fixed script,Operating,8,6,1
+Fixed script,Operating,8,7,1
+Fixed script,Operating,8,8,1
+Fixed script,Operating,8,9,0
+Fixed script,Operating,8,10,0
+Fixed script,Operating,9,1,1
+Fixed script,Operating,9,2,1
+Fixed script,Operating,9,3,1
+Fixed script,Operating,9,4,1
+Fixed script,Operating,9,5,1
+Fixed script,Operating,9,6,1
+Fixed script,Operating,9,7,1
+Fixed script,Operating,9,8,1
+Fixed script,Operating,9,9,1
+Fixed script,Operating,9,10,1
+Fixed script,Operating,10,1,1
+Fixed script,Operating,10,2,1
+Fixed script,Operating,10,3,1
+Fixed script,Operating,10,4,1
+Fixed script,Operating,10,5,1
+Fixed script,Operating,10,6,1
+Fixed script,Operating,10,7,1
+Fixed script,Operating,10,8,1
+Fixed script,Operating,10,9,0
+Fixed script,Operating,10,10,0
+Fixed script,Operating,11,1,1
+Fixed script,Operating,11,2,1
+Fixed script,Operating,11,3,1
+Fixed script,Operating,11,4,1
+Fixed script,Operating,11,5,1
+Fixed script,Operating,11,6,1
+Fixed script,Operating,11,7,1
+Fixed script,Operating,11,8,1
+Fixed script,Operating,11,9,1
+Fixed script,Operating,11,10,0
+Fixed script,Operating,12,1,1
+Fixed script,Operating,12,2,1
+Fixed script,Operating,12,3,1
+Fixed script,Operating,12,4,1
+Fixed script,Operating,12,5,1
+Fixed script,Operating,12,6,1
+Fixed script,Operating,12,7,1
+Fixed script,Operating,12,8,1
+Fixed script,Operating,12,9,1
+Fixed script,Operating,12,10,1
+Fixed script,Output change,1,1,1
+Fixed script,Output change,1,2,1
+Fixed script,Output change,1,3,1
+Fixed script,Output change,1,4,1
+Fixed script,Output change,1,5,1
+Fixed script,Output change,1,6,1
+Fixed script,Output change,1,7,1
+Fixed script,Output change,1,8,1
+Fixed script,Output change,1,9,0
+Fixed script,Output change,1,10,0
+Fixed script,Output change,2,1,1
+Fixed script,Output change,2,2,1
+Fixed script,Output change,2,3,1
+Fixed script,Output change,2,4,1
+Fixed script,Output change,2,5,1
+Fixed script,Output change,2,6,1
+Fixed script,Output change,2,7,0
+Fixed script,Output change,2,8,0
+Fixed script,Output change,2,9,0
+Fixed script,Output change,2,10,0
+Fixed script,Output change,3,1,1
+Fixed script,Output change,3,2,1
+Fixed script,Output change,3,3,1
+Fixed script,Output change,3,4,1
+Fixed script,Output change,3,5,1
+Fixed script,Output change,3,6,0
+Fixed script,Output change,3,7,0
+Fixed script,Output change,3,8,0
+Fixed script,Output change,3,9,0
+Fixed script,Output change,3,10,0
+Fixed script,Output change,4,1,1
+Fixed script,Output change,4,2,1
+Fixed script,Output change,4,3,1
+Fixed script,Output change,4,4,1
+Fixed script,Output change,4,5,1
+Fixed script,Output change,4,6,1
+Fixed script,Output change,4,7,0
+Fixed script,Output change,4,8,0
+Fixed script,Output change,4,9,0
+Fixed script,Output change,4,10,0
+Fixed script,Output change,5,1,1
+Fixed script,Output change,5,2,1
+Fixed script,Output change,5,3,1
+Fixed script,Output change,5,4,1
+Fixed script,Output change,5,5,1
+Fixed script,Output change,5,6,1
+Fixed script,Output change,5,7,1
+Fixed script,Output change,5,8,1
+Fixed script,Output change,5,9,0
+Fixed script,Output change,5,10,0
+Fixed script,Output change,6,1,1
+Fixed script,Output change,6,2,1
+Fixed script,Output change,6,3,1
+Fixed script,Output change,6,4,1
+Fixed script,Output change,6,5,1
+Fixed script,Output change,6,6,1
+Fixed script,Output change,6,7,1
+Fixed script,Output change,6,8,1
+Fixed script,Output change,6,9,0
+Fixed script,Output change,6,10,0
+Fixed script,Output change,7,1,1
+Fixed script,Output change,7,2,1
+Fixed script,Output change,7,3,1
+Fixed script,Output change,7,4,1
+Fixed script,Output change,7,5,1
+Fixed script,Output change,7,6,1
+Fixed script,Output change,7,7,0
+Fixed script,Output change,7,8,0
+Fixed script,Output change,7,9,0
+Fixed script,Output change,7,10,0
+Fixed script,Output change,8,1,1
+Fixed script,Output change,8,2,1
+Fixed script,Output change,8,3,1
+Fixed script,Output change,8,4,1
+Fixed script,Output change,8,5,1
+Fixed script,Output change,8,6,1
+Fixed script,Output change,8,7,1
+Fixed script,Output change,8,8,1
+Fixed script,Output change,8,9,1
+Fixed script,Output change,8,10,0
+Fixed script,Output change,9,1,1
+Fixed script,Output change,9,2,1
+Fixed script,Output change,9,3,1
+Fixed script,Output change,9,4,1
+Fixed script,Output change,9,5,1
+Fixed script,Output change,9,6,1
+Fixed script,Output change,9,7,1
+Fixed script,Output change,9,8,0
+Fixed script,Output change,9,9,0
+Fixed script,Output change,9,10,0
+Fixed script,Output change,10,1,1
+Fixed script,Output change,10,2,1
+Fixed script,Output change,10,3,1
+Fixed script,Output change,10,4,1
+Fixed script,Output change,10,5,1
+Fixed script,Output change,10,6,1
+Fixed script,Output change,10,7,1
+Fixed script,Output change,10,8,0
+Fixed script,Output change,10,9,0
+Fixed script,Output change,10,10,0
+Fixed script,Output change,11,1,1
+Fixed script,Output change,11,2,1
+Fixed script,Output change,11,3,1
+Fixed script,Output change,11,4,1
+Fixed script,Output change,11,5,1
+Fixed script,Output change,11,6,1
+Fixed script,Output change,11,7,1
+Fixed script,Output change,11,8,1
+Fixed script,Output change,11,9,0
+Fixed script,Output change,11,10,0
+Fixed script,Output change,12,1,1
+Fixed script,Output change,12,2,1
+Fixed script,Output change,12,3,1
+Fixed script,Output change,12,4,1
+Fixed script,Output change,12,5,1
+Fixed script,Output change,12,6,1
+Fixed script,Output change,12,7,0
+Fixed script,Output change,12,8,0
+Fixed script,Output change,12,9,0
+Fixed script,Output change,12,10,0
+Agent,Full model,1,1,1
+Agent,Full model,1,2,1
+Agent,Full model,1,3,1
+Agent,Full model,1,4,1
+Agent,Full model,1,5,1
+Agent,Full model,1,6,1
+Agent,Full model,1,7,1
+Agent,Full model,1,8,1
+Agent,Full model,1,9,1
+Agent,Full model,1,10,0
+Agent,Full model,2,1,1
+Agent,Full model,2,2,1
+Agent,Full model,2,3,1
+Agent,Full model,2,4,1
+Agent,Full model,2,5,1
+Agent,Full model,2,6,1
+Agent,Full model,2,7,1
+Agent,Full model,2,8,0
+Agent,Full model,2,9,0
+Agent,Full model,2,10,0
+Agent,Full model,3,1,1
+Agent,Full model,3,2,1
+Agent,Full model,3,3,1
+Agent,Full model,3,4,1
+Agent,Full model,3,5,1
+Agent,Full model,3,6,1
+Agent,Full model,3,7,1
+Agent,Full model,3,8,1
+Agent,Full model,3,9,0
+Agent,Full model,3,10,0
+Agent,Full model,4,1,1
+Agent,Full model,4,2,1
+Agent,Full model,4,3,1
+Agent,Full model,4,4,1
+Agent,Full model,4,5,1
+Agent,Full model,4,6,1
+Agent,Full model,4,7,1
+Agent,Full model,4,8,1
+Agent,Full model,4,9,1
+Agent,Full model,4,10,1
+Agent,Full model,5,1,1
+Agent,Full model,5,2,1
+Agent,Full model,5,3,1
+Agent,Full model,5,4,1
+Agent,Full model,5,5,1
+Agent,Full model,5,6,1
+Agent,Full model,5,7,1
+Agent,Full model,5,8,1
+Agent,Full model,5,9,1
+Agent,Full model,5,10,0
+Agent,Full model,6,1,1
+Agent,Full model,6,2,1
+Agent,Full model,6,3,1
+Agent,Full model,6,4,1
+Agent,Full model,6,5,1
+Agent,Full model,6,6,1
+Agent,Full model,6,7,1
+Agent,Full model,6,8,1
+Agent,Full model,6,9,1
+Agent,Full model,6,10,1
+Agent,Full model,7,1,1
+Agent,Full model,7,2,1
+Agent,Full model,7,3,1
+Agent,Full model,7,4,1
+Agent,Full model,7,5,1
+Agent,Full model,7,6,1
+Agent,Full model,7,7,1
+Agent,Full model,7,8,1
+Agent,Full model,7,9,1
+Agent,Full model,7,10,1
+Agent,Full model,8,1,1
+Agent,Full model,8,2,1
+Agent,Full model,8,3,1
+Agent,Full model,8,4,1
+Agent,Full model,8,5,1
+Agent,Full model,8,6,1
+Agent,Full model,8,7,1
+Agent,Full model,8,8,1
+Agent,Full model,8,9,1
+Agent,Full model,8,10,1
+Agent,Full model,9,1,1
+Agent,Full model,9,2,1
+Agent,Full model,9,3,1
+Agent,Full model,9,4,1
+Agent,Full model,9,5,1
+Agent,Full model,9,6,1
+Agent,Full model,9,7,1
+Agent,Full model,9,8,1
+Agent,Full model,9,9,1
+Agent,Full model,9,10,0
+Agent,Full model,10,1,1
+Agent,Full model,10,2,1
+Agent,Full model,10,3,1
+Agent,Full model,10,4,1
+Agent,Full model,10,5,1
+Agent,Full model,10,6,1
+Agent,Full model,10,7,1
+Agent,Full model,10,8,0
+Agent,Full model,10,9,0
+Agent,Full model,10,10,0
+Agent,Full model,11,1,1
+Agent,Full model,11,2,1
+Agent,Full model,11,3,1
+Agent,Full model,11,4,1
+Agent,Full model,11,5,1
+Agent,Full model,11,6,1
+Agent,Full model,11,7,1
+Agent,Full model,11,8,1
+Agent,Full model,11,9,1
+Agent,Full model,11,10,0
+Agent,Full model,12,1,1
+Agent,Full model,12,2,1
+Agent,Full model,12,3,1
+Agent,Full model,12,4,1
+Agent,Full model,12,5,1
+Agent,Full model,12,6,1
+Agent,Full model,12,7,1
+Agent,Full model,12,8,0
+Agent,Full model,12,9,0
+Agent,Full model,12,10,0
+Agent,Geometry,1,1,1
+Agent,Geometry,1,2,1
+Agent,Geometry,1,3,1
+Agent,Geometry,1,4,1
+Agent,Geometry,1,5,1
+Agent,Geometry,1,6,1
+Agent,Geometry,1,7,1
+Agent,Geometry,1,8,1
+Agent,Geometry,1,9,1
+Agent,Geometry,1,10,0
+Agent,Geometry,2,1,1
+Agent,Geometry,2,2,1
+Agent,Geometry,2,3,1
+Agent,Geometry,2,4,1
+Agent,Geometry,2,5,1
+Agent,Geometry,2,6,1
+Agent,Geometry,2,7,1
+Agent,Geometry,2,8,1
+Agent,Geometry,2,9,1
+Agent,Geometry,2,10,0
+Agent,Geometry,3,1,1
+Agent,Geometry,3,2,1
+Agent,Geometry,3,3,1
+Agent,Geometry,3,4,1
+Agent,Geometry,3,5,1
+Agent,Geometry,3,6,1
+Agent,Geometry,3,7,1
+Agent,Geometry,3,8,1
+Agent,Geometry,3,9,1
+Agent,Geometry,3,10,0
+Agent,Geometry,4,1,1
+Agent,Geometry,4,2,1
+Agent,Geometry,4,3,1
+Agent,Geometry,4,4,1
+Agent,Geometry,4,5,1
+Agent,Geometry,4,6,1
+Agent,Geometry,4,7,1
+Agent,Geometry,4,8,1
+Agent,Geometry,4,9,0
+Agent,Geometry,4,10,0
+Agent,Geometry,5,1,1
+Agent,Geometry,5,2,1
+Agent,Geometry,5,3,1
+Agent,Geometry,5,4,1
+Agent,Geometry,5,5,1
+Agent,Geometry,5,6,1
+Agent,Geometry,5,7,1
+Agent,Geometry,5,8,1
+Agent,Geometry,5,9,1
+Agent,Geometry,5,10,0
+Agent,Geometry,6,1,1
+Agent,Geometry,6,2,1
+Agent,Geometry,6,3,1
+Agent,Geometry,6,4,1
+Agent,Geometry,6,5,1
+Agent,Geometry,6,6,1
+Agent,Geometry,6,7,1
+Agent,Geometry,6,8,1
+Agent,Geometry,6,9,1
+Agent,Geometry,6,10,0
+Agent,Geometry,7,1,1
+Agent,Geometry,7,2,1
+Agent,Geometry,7,3,1
+Agent,Geometry,7,4,1
+Agent,Geometry,7,5,1
+Agent,Geometry,7,6,1
+Agent,Geometry,7,7,1
+Agent,Geometry,7,8,1
+Agent,Geometry,7,9,0
+Agent,Geometry,7,10,0
+Agent,Geometry,8,1,1
+Agent,Geometry,8,2,1
+Agent,Geometry,8,3,1
+Agent,Geometry,8,4,1
+Agent,Geometry,8,5,1
+Agent,Geometry,8,6,1
+Agent,Geometry,8,7,1
+Agent,Geometry,8,8,0
+Agent,Geometry,8,9,0
+Agent,Geometry,8,10,0
+Agent,Geometry,9,1,1
+Agent,Geometry,9,2,1
+Agent,Geometry,9,3,1
+Agent,Geometry,9,4,1
+Agent,Geometry,9,5,1
+Agent,Geometry,9,6,1
+Agent,Geometry,9,7,1
+Agent,Geometry,9,8,1
+Agent,Geometry,9,9,0
+Agent,Geometry,9,10,0
+Agent,Geometry,10,1,1
+Agent,Geometry,10,2,1
+Agent,Geometry,10,3,1
+Agent,Geometry,10,4,1
+Agent,Geometry,10,5,1
+Agent,Geometry,10,6,1
+Agent,Geometry,10,7,1
+Agent,Geometry,10,8,1
+Agent,Geometry,10,9,1
+Agent,Geometry,10,10,0
+Agent,Geometry,11,1,1
+Agent,Geometry,11,2,1
+Agent,Geometry,11,3,1
+Agent,Geometry,11,4,1
+Agent,Geometry,11,5,1
+Agent,Geometry,11,6,1
+Agent,Geometry,11,7,1
+Agent,Geometry,11,8,1
+Agent,Geometry,11,9,1
+Agent,Geometry,11,10,1
+Agent,Geometry,12,1,1
+Agent,Geometry,12,2,1
+Agent,Geometry,12,3,1
+Agent,Geometry,12,4,1
+Agent,Geometry,12,5,1
+Agent,Geometry,12,6,1
+Agent,Geometry,12,7,1
+Agent,Geometry,12,8,1
+Agent,Geometry,12,9,0
+Agent,Geometry,12,10,0
+Agent,Operating,1,1,1
+Agent,Operating,1,2,1
+Agent,Operating,1,3,1
+Agent,Operating,1,4,1
+Agent,Operating,1,5,1
+Agent,Operating,1,6,1
+Agent,Operating,1,7,1
+Agent,Operating,1,8,1
+Agent,Operating,1,9,1
+Agent,Operating,1,10,1
+Agent,Operating,2,1,1
+Agent,Operating,2,2,1
+Agent,Operating,2,3,1
+Agent,Operating,2,4,1
+Agent,Operating,2,5,1
+Agent,Operating,2,6,1
+Agent,Operating,2,7,1
+Agent,Operating,2,8,1
+Agent,Operating,2,9,1
+Agent,Operating,2,10,1
+Agent,Operating,3,1,1
+Agent,Operating,3,2,1
+Agent,Operating,3,3,1
+Agent,Operating,3,4,1
+Agent,Operating,3,5,1
+Agent,Operating,3,6,1
+Agent,Operating,3,7,1
+Agent,Operating,3,8,1
+Agent,Operating,3,9,1
+Agent,Operating,3,10,1
+Agent,Operating,4,1,1
+Agent,Operating,4,2,1
+Agent,Operating,4,3,1
+Agent,Operating,4,4,1
+Agent,Operating,4,5,1
+Agent,Operating,4,6,1
+Agent,Operating,4,7,1
+Agent,Operating,4,8,1
+Agent,Operating,4,9,1
+Agent,Operating,4,10,1
+Agent,Operating,5,1,1
+Agent,Operating,5,2,1
+Agent,Operating,5,3,1
+Agent,Operating,5,4,1
+Agent,Operating,5,5,1
+Agent,Operating,5,6,1
+Agent,Operating,5,7,1
+Agent,Operating,5,8,1
+Agent,Operating,5,9,1
+Agent,Operating,5,10,1
+Agent,Operating,6,1,1
+Agent,Operating,6,2,1
+Agent,Operating,6,3,1
+Agent,Operating,6,4,1
+Agent,Operating,6,5,1
+Agent,Operating,6,6,1
+Agent,Operating,6,7,1
+Agent,Operating,6,8,1
+Agent,Operating,6,9,1
+Agent,Operating,6,10,1
+Agent,Operating,7,1,1
+Agent,Operating,7,2,1
+Agent,Operating,7,3,1
+Agent,Operating,7,4,1
+Agent,Operating,7,5,1
+Agent,Operating,7,6,1
+Agent,Operating,7,7,1
+Agent,Operating,7,8,1
+Agent,Operating,7,9,0
+Agent,Operating,7,10,0
+Agent,Operating,8,1,1
+Agent,Operating,8,2,1
+Agent,Operating,8,3,1
+Agent,Operating,8,4,1
+Agent,Operating,8,5,1
+Agent,Operating,8,6,1
+Agent,Operating,8,7,1
+Agent,Operating,8,8,1
+Agent,Operating,8,9,1
+Agent,Operating,8,10,1
+Agent,Operating,9,1,1
+Agent,Operating,9,2,1
+Agent,Operating,9,3,1
+Agent,Operating,9,4,1
+Agent,Operating,9,5,1
+Agent,Operating,9,6,1
+Agent,Operating,9,7,1
+Agent,Operating,9,8,1
+Agent,Operating,9,9,1
+Agent,Operating,9,10,1
+Agent,Operating,10,1,1
+Agent,Operating,10,2,1
+Agent,Operating,10,3,1
+Agent,Operating,10,4,1
+Agent,Operating,10,5,1
+Agent,Operating,10,6,1
+Agent,Operating,10,7,1
+Agent,Operating,10,8,1
+Agent,Operating,10,9,1
+Agent,Operating,10,10,1
+Agent,Operating,11,1,1
+Agent,Operating,11,2,1
+Agent,Operating,11,3,1
+Agent,Operating,11,4,1
+Agent,Operating,11,5,1
+Agent,Operating,11,6,1
+Agent,Operating,11,7,1
+Agent,Operating,11,8,1
+Agent,Operating,11,9,1
+Agent,Operating,11,10,1
+Agent,Operating,12,1,1
+Agent,Operating,12,2,1
+Agent,Operating,12,3,1
+Agent,Operating,12,4,1
+Agent,Operating,12,5,1
+Agent,Operating,12,6,1
+Agent,Operating,12,7,1
+Agent,Operating,12,8,1
+Agent,Operating,12,9,1
+Agent,Operating,12,10,0
+Agent,Output change,1,1,1
+Agent,Output change,1,2,1
+Agent,Output change,1,3,1
+Agent,Output change,1,4,1
+Agent,Output change,1,5,1
+Agent,Output change,1,6,1
+Agent,Output change,1,7,1
+Agent,Output change,1,8,1
+Agent,Output change,1,9,1
+Agent,Output change,1,10,0
+Agent,Output change,2,1,1
+Agent,Output change,2,2,1
+Agent,Output change,2,3,1
+Agent,Output change,2,4,1
+Agent,Output change,2,5,1
+Agent,Output change,2,6,1
+Agent,Output change,2,7,1
+Agent,Output change,2,8,1
+Agent,Output change,2,9,0
+Agent,Output change,2,10,0
+Agent,Output change,3,1,1
+Agent,Output change,3,2,1
+Agent,Output change,3,3,1
+Agent,Output change,3,4,1
+Agent,Output change,3,5,1
+Agent,Output change,3,6,1
+Agent,Output change,3,7,1
+Agent,Output change,3,8,1
+Agent,Output change,3,9,1
+Agent,Output change,3,10,0
+Agent,Output change,4,1,1
+Agent,Output change,4,2,1
+Agent,Output change,4,3,1
+Agent,Output change,4,4,1
+Agent,Output change,4,5,1
+Agent,Output change,4,6,1
+Agent,Output change,4,7,1
+Agent,Output change,4,8,1
+Agent,Output change,4,9,1
+Agent,Output change,4,10,0
+Agent,Output change,5,1,1
+Agent,Output change,5,2,1
+Agent,Output change,5,3,1
+Agent,Output change,5,4,1
+Agent,Output change,5,5,1
+Agent,Output change,5,6,1
+Agent,Output change,5,7,1
+Agent,Output change,5,8,1
+Agent,Output change,5,9,0
+Agent,Output change,5,10,0
+Agent,Output change,6,1,1
+Agent,Output change,6,2,1
+Agent,Output change,6,3,1
+Agent,Output change,6,4,1
+Agent,Output change,6,5,1
+Agent,Output change,6,6,1
+Agent,Output change,6,7,1
+Agent,Output change,6,8,1
+Agent,Output change,6,9,1
+Agent,Output change,6,10,0
+Agent,Output change,7,1,1
+Agent,Output change,7,2,1
+Agent,Output change,7,3,1
+Agent,Output change,7,4,1
+Agent,Output change,7,5,1
+Agent,Output change,7,6,1
+Agent,Output change,7,7,1
+Agent,Output change,7,8,1
+Agent,Output change,7,9,1
+Agent,Output change,7,10,1
+Agent,Output change,8,1,1
+Agent,Output change,8,2,1
+Agent,Output change,8,3,1
+Agent,Output change,8,4,1
+Agent,Output change,8,5,1
+Agent,Output change,8,6,1
+Agent,Output change,8,7,1
+Agent,Output change,8,8,1
+Agent,Output change,8,9,1
+Agent,Output change,8,10,1
+Agent,Output change,9,1,1
+Agent,Output change,9,2,1
+Agent,Output change,9,3,1
+Agent,Output change,9,4,1
+Agent,Output change,9,5,1
+Agent,Output change,9,6,1
+Agent,Output change,9,7,1
+Agent,Output change,9,8,1
+Agent,Output change,9,9,1
+Agent,Output change,9,10,0
+Agent,Output change,10,1,1
+Agent,Output change,10,2,1
+Agent,Output change,10,3,1
+Agent,Output change,10,4,1
+Agent,Output change,10,5,1
+Agent,Output change,10,6,1
+Agent,Output change,10,7,1
+Agent,Output change,10,8,1
+Agent,Output change,10,9,1
+Agent,Output change,10,10,1
+Agent,Output change,11,1,1
+Agent,Output change,11,2,1
+Agent,Output change,11,3,1
+Agent,Output change,11,4,1
+Agent,Output change,11,5,1
+Agent,Output change,11,6,1
+Agent,Output change,11,7,1
+Agent,Output change,11,8,1
+Agent,Output change,11,9,0
+Agent,Output change,11,10,0
+Agent,Output change,12,1,1
+Agent,Output change,12,2,1
+Agent,Output change,12,3,1
+Agent,Output change,12,4,1
+Agent,Output change,12,5,1
+Agent,Output change,12,6,1
+Agent,Output change,12,7,1
+Agent,Output change,12,8,1
+Agent,Output change,12,9,1
+Agent,Output change,12,10,0

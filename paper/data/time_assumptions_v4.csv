@@ -1,0 +1,4 @@
+﻿method,preparation_min,active_min_per_case,review_min_per_case,solver_min_per_case
+GUI,30,24,5,8
+Fixed script,360,3,2,8
+Agent,420,5,3,8

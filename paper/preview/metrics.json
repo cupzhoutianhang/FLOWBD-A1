@@ -1,0 +1,93 @@
+{
+  "scope": "descriptive final-state statistics; internal paired outputs; assumed human-time costs; CSV postprocessing",
+  "completion": {
+    "Agent": {
+      "n": 480,
+      "valid": 433,
+      "final_valid_pct": 90.20833333333333
+    },
+    "Fixed script": {
+      "n": 480,
+      "valid": 364,
+      "final_valid_pct": 75.83333333333333
+    },
+    "GUI": {
+      "n": 480,
+      "valid": 461,
+      "final_valid_pct": 96.04166666666667
+    }
+  },
+  "paired_voltage": {
+    "n": 72,
+    "mean_absolute_relative_difference_pct": 0.20333307457456798,
+    "median_absolute_relative_difference_pct": 0.16049838827556745,
+    "maximum_absolute_relative_difference_pct": 0.942308181674847,
+    "signed_mean_pct": 0.03027268255748384,
+    "descriptive_95pct_limits": [
+      -0.5104761967235559,
+      0.5710215618385236
+    ],
+    "outside_limits": 5
+  },
+  "paired_pressure": {
+    "n": 72,
+    "mean_absolute_relative_difference_pct": 0.4661441217893425,
+    "median_absolute_relative_difference_pct": 0.39732480685875604,
+    "maximum_absolute_relative_difference_pct": 2.459785047727551,
+    "signed_mean_pct": 0.055420066640029395,
+    "descriptive_95pct_limits": [
+      -1.1620478758014066,
+      1.2728880090814652
+    ],
+    "outside_limits": 5
+  },
+  "batch": {
+    "12": {
+      "rounds": 10,
+      "mean_valid_pct": 91.66666666666667,
+      "between_round_sd_pct": 7.8567420131838634
+    },
+    "24": {
+      "rounds": 10,
+      "mean_valid_pct": 93.75,
+      "between_round_sd_pct": 4.500514373894346
+    },
+    "48": {
+      "rounds": 10,
+      "mean_valid_pct": 94.16666666666667,
+      "between_round_sd_pct": 4.025382429497067
+    },
+    "96": {
+      "rounds": 10,
+      "mean_valid_pct": 90.625,
+      "between_round_sd_pct": 2.5038550524055485
+    },
+    "144": {
+      "rounds": 10,
+      "mean_valid_pct": 87.70833333333333,
+      "between_round_sd_pct": 3.071821184728452
+    }
+  },
+  "batch_submitted": 3240,
+  "batch_final_invalid": 320,
+  "separate_error_count": 93,
+  "human_time_at_96_tasks_min": {
+    "GUI": 2814.0,
+    "Fixed script": 840.0,
+    "Agent": 1188.0
+  },
+  "gui_agent_break_even_tasks": 18.571428571428573,
+  "response": {
+    "n": 375,
+    "depths": 15,
+    "flows": 25,
+    "voltage_range_V": [
+      1.0066579236987505,
+      1.044943660839137
+    ],
+    "pressure_range_kPa": [
+      0.6626463900468054,
+      12.205969206529653
+    ]
+  }
+}

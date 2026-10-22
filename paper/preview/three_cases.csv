@@ -1,0 +1,4 @@
+case_id,status,W_ch,U
+case_0001,pending,1.4[mm],10[mL/min]
+case_0002,pending,1.4[mm],25[mL/min]
+case_0003,pending,1.4[mm],40[mL/min]

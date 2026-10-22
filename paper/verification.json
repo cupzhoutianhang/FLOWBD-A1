@@ -1,0 +1,13 @@
+{
+  "tested_date": "2026-10-22",
+  "python": "3.12.14",
+  "checks": [
+    "7 unittest cases passed",
+    "Figures 3–7 regenerated from unchanged CSV inputs",
+    "three pending parameter cases exported",
+    "SHA256 integrity of six data files and reference MPH checked"
+  ],
+  "comsol_solutions_executed": 0,
+  "full_flowbd_host_published": false,
+  "external_literature_pairs_published": 0
+}

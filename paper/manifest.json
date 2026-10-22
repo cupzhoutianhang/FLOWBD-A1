@@ -1,0 +1,40 @@
+{
+  "date": "2026-10-22",
+  "files": [
+    {
+      "path": "data/task_outcomes_v4.csv",
+      "sha256": "cf63334476770afe4ef48ff0c0cafea51cd6bc461be297a89b0a7e4ab98b888a",
+      "origin": "author-supplied CSV"
+    },
+    {
+      "path": "data/paired_outputs_v4.csv",
+      "sha256": "1ed873d14f48939b119c94209a2939fcf40d1add2f724a3704f688ca54511844",
+      "origin": "author-supplied CSV"
+    },
+    {
+      "path": "data/batch_rounds_v4.csv",
+      "sha256": "08d88971b502924fcb81acdfeeef56f707626ad904b364df1c65d80f2f95c439",
+      "origin": "author-supplied CSV"
+    },
+    {
+      "path": "data/time_assumptions_v4.csv",
+      "sha256": "6bb1939d0681e9d4c936601a4c74076a37b7e11ace608cb7be8a1421295e560c",
+      "origin": "author-supplied CSV"
+    },
+    {
+      "path": "data/battery_response_v4.csv",
+      "sha256": "bcc86e355ecc50d3a808e2564715038d3505918e00da44362be999d636467935",
+      "origin": "author-supplied CSV"
+    },
+    {
+      "path": "data/failure_categories.csv",
+      "sha256": "176a5e275499510810d04339173f94690964d472d70216e57515f23e4e33ece0",
+      "origin": "separately aggregated error counts"
+    },
+    {
+      "path": "models/iron_chromium_interdigitated_reference.mph",
+      "sha256": "c6847157fec13d9e71d314306a4edbae9ca8fbe3ee8a62a0d7bfae6d29d6989d",
+      "origin": "author-supplied reference MPH; COMSOL 6.3.0.290"
+    }
+  ]
+}
