@@ -1,0 +1,55 @@
+{
+  "source_rows": 400,
+  "unique_descriptor_coordinates": 329,
+  "feature_columns": [
+    "depth_mm",
+    "utilization"
+  ],
+  "response_column": "efficiency_pct",
+  "best_efficiency_pct": 78.77479741,
+  "duplicate_coordinate_rows": 96,
+  "source_sha256": "a8a7ad0e658dadbb57b4567f5e7d02e3f352847154c5fa18db6b914555f03a19",
+  "oracle": "unchanged archived responses; no simulator or surrogate-generated labels",
+  "validation": "5-fold GroupKFold; identical coordinate pairs stay in one fold",
+  "main_protocol": {
+    "repeats": 40,
+    "initial": 20,
+    "batch": 5,
+    "budget": 120
+  },
+  "large_initialization_protocol": {
+    "repeats": 20,
+    "initial": 100,
+    "batch": 20,
+    "budget": 300
+  },
+  "coordinate_mean_protocol": {
+    "repeats": 20,
+    "initial": 20,
+    "batch": 5,
+    "budget": 120
+  },
+  "kappa": 2.0,
+  "xi_percentage_points": 0.01,
+  "kernel": "constant * ARD Matern 5/2 + fitted white noise",
+  "full_data_descriptive_kernel": "1.06**2 * Matern(length_scale=[5, 0.0226], nu=2.5) + WhiteKernel(noise_level=0.0447)",
+  "COMSOL_executed": false,
+  "feature_definition": "author-specified physics-motivated descriptors: depth and carbon-cloth utilization; utilization combines width and spacing",
+  "coordinate_multiplicity": "different archived records can share descriptors; grouped validation and fitted observation noise account for this structure",
+  "regret_integration": "post-step left-endpoint regret over batch intervals, divided by post-initialization budget span",
+  "additional_posthoc_protocol": {
+    "name": "without_record_400",
+    "pool_size": 399,
+    "repeats": 20,
+    "initial": 20,
+    "batch": 5,
+    "budget": 120
+  },
+  "grouping_precision_decimals": [
+    9,
+    8,
+    6,
+    4,
+    3
+  ]
+}

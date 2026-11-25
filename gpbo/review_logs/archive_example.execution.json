@@ -1,0 +1,20 @@
+{
+  "name": "archive_example",
+  "command": [
+    "python",
+    "examples/replay.py",
+    "--method",
+    "GP-EI",
+    "--seed",
+    "0",
+    "--plot"
+  ],
+  "started_utc": "2026-11-11T09:59:26.269830+00:00",
+  "ended_utc": "2026-11-11T09:59:27.526435+00:00",
+  "elapsed_seconds": 1.256613915989874,
+  "exit_code": 0,
+  "stdout": "archive_example.stdout.txt",
+  "stderr": "archive_example.stderr.txt",
+  "stdout_sha256": "05b788a28db1787ee26a36637e6788107ab602b2de696fb337541d5a3b248190",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

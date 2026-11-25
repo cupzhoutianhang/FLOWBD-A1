@@ -1,0 +1,21 @@
+{
+  "name": "main_40_seeds",
+  "command": [
+    "python",
+    "examples/benchmark.py",
+    "--protocol",
+    "main",
+    "--seeds",
+    "40",
+    "--workers",
+    "3"
+  ],
+  "started_utc": "2026-11-11T09:59:27.526968+00:00",
+  "ended_utc": "2026-11-11T09:59:33.453730+00:00",
+  "elapsed_seconds": 5.92676429200219,
+  "exit_code": 0,
+  "stdout": "main_40_seeds.stdout.txt",
+  "stderr": "main_40_seeds.stderr.txt",
+  "stdout_sha256": "609353b61c0a7425743ea050bf713ae61331daf804306f5e1adc1a86a09a37e1",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

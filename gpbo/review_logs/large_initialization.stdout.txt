@@ -1,0 +1,7 @@
+           runs  exact_recovery  near_recovery  median_regret_area_pp
+method                                                               
+GP-AL        20            1.00            1.0               0.004088
+GP-EI        20            1.00            1.0               0.004088
+GP-UCB       20            1.00            1.0               0.006131
+GP-greedy    20            1.00            1.0               0.023180
+Random       20            0.85            1.0               0.030435

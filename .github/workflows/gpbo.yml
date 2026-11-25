@@ -1,0 +1,31 @@
+name: gpbo-archive-example
+on:
+  push:
+    paths: ['gpbo/**', '.github/workflows/gpbo.yml']
+  pull_request:
+    paths: ['gpbo/**', '.github/workflows/gpbo.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: gpbo
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: gpbo/requirements-lock.txt
+      - run: python -m pip install -r requirements-lock.txt
+      - run: python -m pip install -e ".[plots]"
+      - run: python -m unittest discover -s tests -v
+      - run: python examples/verify_reference.py
+      - run: python examples/replay.py --plot
+      - run: python examples/benchmark.py --protocol main --seeds 2

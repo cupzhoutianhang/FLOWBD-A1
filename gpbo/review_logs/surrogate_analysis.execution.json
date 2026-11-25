@@ -1,0 +1,15 @@
+{
+  "name": "surrogate_analysis",
+  "command": [
+    "python",
+    "examples/analyze_surrogate.py"
+  ],
+  "started_utc": "2026-11-11T09:59:45.483931+00:00",
+  "ended_utc": "2026-11-11T09:59:46.746417+00:00",
+  "elapsed_seconds": 1.2624934580235276,
+  "exit_code": 0,
+  "stdout": "surrogate_analysis.stdout.txt",
+  "stderr": "surrogate_analysis.stderr.txt",
+  "stdout_sha256": "1a249517a76cdf972c1fadbe4bb6373156865da45bd8c64bf45568b6dfebfd01",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

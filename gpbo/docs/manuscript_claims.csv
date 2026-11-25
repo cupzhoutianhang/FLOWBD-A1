@@ -1,0 +1,47 @@
+﻿claim,computed_value,manuscript_text,paragraph_start,evidence,status
+source records,400,400,The archive contains,data/raw/two_variables.csv,verified
+exact pairs,329,329,The 400 rows occupy,data/raw/two_variables.csv,verified
+records at duplicate pairs,96,96,The 400 rows occupy,data/raw/two_variables.csv,verified
+maximum within-pair range,1.855967640000003,1.856,The 400 rows occupy,data/raw/two_variables.csv,verified
+minimum efficiency,69.81113146,69.8111,Archived efficiency ranges,data/raw/two_variables.csv,verified
+maximum efficiency,78.77479741,78.7748,Archived efficiency ranges,data/raw/two_variables.csv,verified
+gap between first and second responses,0.03970122000001197,0.03970,Archived efficiency ranges,data/raw/two_variables.csv,verified
+responses above 78 percent,38,38,Archived efficiency ranges,data/raw/two_variables.csv,verified
+high responses in stated utilization band,31,31,Archived efficiency ranges,data/raw/two_variables.csv,verified
+Table 1 GP,"0.7368325733847108,0.4195775327341058,0.8905568909576296",0.7368; 0.4196; 0.8906,Table 1,review_results/validation/validation_summary.csv,verified
+Table 1 GB,"0.7812286394440386,0.4088753250149455,0.8769711114574288",0.7812; 0.4089; 0.8770,Table 1,review_results/validation/validation_summary.csv,verified
+Table 1 RF,"0.802797957317552,0.4015785196280198,0.870083800858641",0.8028; 0.4016; 0.8701,Table 1,review_results/validation/validation_summary.csv,verified
+Table 1 SVR,"0.8143048606525217,0.5142045525809674,0.8663328023852247",0.8143; 0.5142; 0.8663,Table 1,review_results/validation/validation_summary.csv,verified
+Table 1 AdaBoost,"0.8380092127756978,0.48972533230640203,0.8584374506849257",0.8380; 0.4897; 0.8584,Table 1,review_results/validation/validation_summary.csv,verified
+Table 1 kNN,"0.8553741084972297,0.5101571703350004,0.8525098594617979",0.8554; 0.5102; 0.8525,Table 1,review_results/validation/validation_summary.csv,verified
+Table 1 DT,"0.8951408966199372,0.46024348708722157,0.8384772918987857",0.8951; 0.4602; 0.8385,Table 1,review_results/validation/validation_summary.csv,verified
+Table 1 Lasso,"1.0640143445424404,0.5718480982734399,0.7717841757703305",1.0640; 0.5718; 0.7718,Table 1,review_results/validation/validation_summary.csv,verified
+Table 1 Elastic net,"1.0644525078921865,0.5734553291944526,0.7715961775543945",1.0645; 0.5735; 0.7716,Table 1,review_results/validation/validation_summary.csv,verified
+Table 1 Ridge,"1.0649339595768414,0.5714685928881543,0.7713895168101162",1.0649; 0.5715; 0.7714,Table 1,review_results/validation/validation_summary.csv,verified
+held-out absolute error record 398,4.825943563578775,4.826,The nominal 95%,review_results/validation/grouped_oof_predictions.csv,verified
+held-out absolute error record 399,4.402430405477034,4.402,The nominal 95%,review_results/validation/grouped_oof_predictions.csv,verified
+held-out absolute error record 400,4.27898177448742,4.279,The nominal 95%,review_results/validation/grouped_oof_predictions.csv,verified
+held-out absolute error record 7,4.110278219498213,4.110,The nominal 95%,review_results/validation/grouped_oof_predictions.csv,verified
+held-out absolute error record 8,4.126061560899373,4.126,The nominal 95%,review_results/validation/grouped_oof_predictions.csv,verified
+95 percent interval covered records,379,379,The nominal 95%,review_results/validation/grouped_oof_predictions.csv,verified
+95 percent empirical coverage,94.75,94.75%,The nominal 95%,review_results/validation/grouped_oof_predictions.csv,verified
+50 percent empirical coverage,62.74999999999999,62.75%,The nominal 95%,review_results/validation/grouped_oof_predictions.csv,verified
+Table 2 Random,12/40; 26/40; Not reached; 0.1388,12/40; 26/40; Not reached; 0.1388,Table 2,review_results/main/metrics.csv,verified
+Table 2 GP-greedy,39/40; 40/40; 95; 0.0582,39/40; 40/40; 95; 0.0582,Table 2,review_results/main/metrics.csv,verified
+Table 2 GP-AL,40/40; 40/40; 25; 0.0243,40/40; 40/40; 25; 0.0243,Table 2,review_results/main/metrics.csv,verified
+Table 2 GP-UCB,40/40; 40/40; 32.5; 0.0248,40/40; 40/40; 32.5; 0.0248,Table 2,review_results/main/metrics.csv,verified
+Table 2 GP-EI,40/40; 40/40; 30; 0.0243,40/40; 40/40; 30; 0.0243,Table 2,review_results/main/metrics.csv,verified
+GP-EI exact recovery at 30,0.9,90.0 percent,Section 3.2,review_results/main/trajectories.csv,verified
+GP-EI exact recovery at 35,1,100 percent,Section 3.2,review_results/main/trajectories.csv,verified
+GP-UCB exact recovery at 45,1,100 percent,Section 3.2,review_results/main/trajectories.csv,verified
+GP-AL exact recovery at 25,1,100 percent,Section 3.2,review_results/main/trajectories.csv,verified
+median paired regret effect,0.10530403925000939,0.1053,Budget-averaged regret complements,review_results/main/metrics.csv,verified
+bootstrap_95_low,0.05541097375000591,0.0554,Budget-averaged regret complements,reference/results/paired_effects.csv; independently rechecked by verify_reference.py,verified
+bootstrap_95_high,0.2121881460000026,0.2122,Budget-averaged regret complements,reference/results/paired_effects.csv; independently rechecked by verify_reference.py,verified
+mean absolute depth attribution,0.013436199020134367,0.013,Mean absolute Shapley contributions,review_results/surrogate/exact_two_feature_shap.csv,verified
+mean absolute utilization attribution,1.7444390204885745,1.744,Mean absolute Shapley contributions,review_results/surrogate/exact_two_feature_shap.csv,verified
+without record 400 GP-EI,20/20,20/20,Section 3.4,review_results/without_record_400/metrics.csv,verified
+without record 400 GP-AL,20/20,20/20,Section 3.4,review_results/without_record_400/metrics.csv,verified
+without record 400 GP-UCB,19/20,19/20,Section 3.4,review_results/without_record_400/metrics.csv,verified
+without record 400 GP-greedy,19/20,19/20,Section 3.4,review_results/without_record_400/metrics.csv,verified
+without record 400 Random,5/20,5/20,Section 3.4,review_results/without_record_400/metrics.csv,verified

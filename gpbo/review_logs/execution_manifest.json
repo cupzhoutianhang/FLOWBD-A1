@@ -1,0 +1,223 @@
+{
+  "python": "3.12.14",
+  "platform": "macOS-26.2-arm64-arm-64bit",
+  "clock": "host datetime in UTC; elapsed time from perf_counter",
+  "execution": "actual local subprocesses; COMSOL unit checks use mocks",
+  "new_COMSOL_solves": 0,
+  "commands": [
+    {
+      "name": "unit_tests",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "started_utc": "2026-11-11T09:59:21.793407+00:00",
+      "ended_utc": "2026-11-11T09:59:22.613102+00:00",
+      "elapsed_seconds": 0.8196995419857558,
+      "exit_code": 0,
+      "stdout": "unit_tests.stdout.txt",
+      "stderr": "unit_tests.stderr.txt",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "88eef12a3942cfe4421045dbc043c322159cb9b9fcc1deac0090998801d8899e"
+    },
+    {
+      "name": "reference_verification",
+      "command": [
+        "python",
+        "examples/verify_reference.py"
+      ],
+      "started_utc": "2026-11-11T09:59:22.613597+00:00",
+      "ended_utc": "2026-11-11T09:59:23.985128+00:00",
+      "elapsed_seconds": 1.3715409580036066,
+      "exit_code": 0,
+      "stdout": "reference_verification.stdout.txt",
+      "stderr": "reference_verification.stderr.txt",
+      "stdout_sha256": "aca14fd0dfc5eccdc85a5c7dc92c25a4f14c6bb844f6936ef54919ed860dd73a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ten_model_training",
+      "command": [
+        "python",
+        "examples/validate_models.py"
+      ],
+      "started_utc": "2026-11-11T09:59:23.985656+00:00",
+      "ended_utc": "2026-11-11T09:59:26.269315+00:00",
+      "elapsed_seconds": 2.283664625021629,
+      "exit_code": 0,
+      "stdout": "ten_model_training.stdout.txt",
+      "stderr": "ten_model_training.stderr.txt",
+      "stdout_sha256": "c8f01583eb30e7b19f81f8c75fb064b8527da01cc3597f6799836a6a9d85d8fc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "archive_example",
+      "command": [
+        "python",
+        "examples/replay.py",
+        "--method",
+        "GP-EI",
+        "--seed",
+        "0",
+        "--plot"
+      ],
+      "started_utc": "2026-11-11T09:59:26.269830+00:00",
+      "ended_utc": "2026-11-11T09:59:27.526435+00:00",
+      "elapsed_seconds": 1.256613915989874,
+      "exit_code": 0,
+      "stdout": "archive_example.stdout.txt",
+      "stderr": "archive_example.stderr.txt",
+      "stdout_sha256": "05b788a28db1787ee26a36637e6788107ab602b2de696fb337541d5a3b248190",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "main_40_seeds",
+      "command": [
+        "python",
+        "examples/benchmark.py",
+        "--protocol",
+        "main",
+        "--seeds",
+        "40",
+        "--workers",
+        "3"
+      ],
+      "started_utc": "2026-11-11T09:59:27.526968+00:00",
+      "ended_utc": "2026-11-11T09:59:33.453730+00:00",
+      "elapsed_seconds": 5.92676429200219,
+      "exit_code": 0,
+      "stdout": "main_40_seeds.stdout.txt",
+      "stderr": "main_40_seeds.stderr.txt",
+      "stdout_sha256": "609353b61c0a7425743ea050bf713ae61331daf804306f5e1adc1a86a09a37e1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "large_initialization",
+      "command": [
+        "python",
+        "examples/benchmark.py",
+        "--protocol",
+        "large_initialization",
+        "--seeds",
+        "20",
+        "--workers",
+        "3"
+      ],
+      "started_utc": "2026-11-11T09:59:33.454636+00:00",
+      "ended_utc": "2026-11-11T09:59:38.211130+00:00",
+      "elapsed_seconds": 4.756502749980427,
+      "exit_code": 0,
+      "stdout": "large_initialization.stdout.txt",
+      "stderr": "large_initialization.stderr.txt",
+      "stdout_sha256": "382af5489e2b7c97db2f443a5a50fa0dfec31f996fadcf24c506af3c842d7e9d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "coordinate_means",
+      "command": [
+        "python",
+        "examples/benchmark.py",
+        "--protocol",
+        "coordinate_means",
+        "--seeds",
+        "20",
+        "--workers",
+        "3"
+      ],
+      "started_utc": "2026-11-11T09:59:38.211942+00:00",
+      "ended_utc": "2026-11-11T09:59:41.752026+00:00",
+      "elapsed_seconds": 3.5400895829952788,
+      "exit_code": 0,
+      "stdout": "coordinate_means.stdout.txt",
+      "stderr": "coordinate_means.stderr.txt",
+      "stdout_sha256": "03a2e2e450a6a7f78a37bbbae35ad64481a9167c09c06895cc251d47cf185da6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "without_record_400",
+      "command": [
+        "python",
+        "examples/benchmark.py",
+        "--protocol",
+        "without_record_400",
+        "--seeds",
+        "20",
+        "--workers",
+        "3"
+      ],
+      "started_utc": "2026-11-11T09:59:41.752693+00:00",
+      "ended_utc": "2026-11-11T09:59:45.483259+00:00",
+      "elapsed_seconds": 3.7305695840041153,
+      "exit_code": 0,
+      "stdout": "without_record_400.stdout.txt",
+      "stderr": "without_record_400.stderr.txt",
+      "stdout_sha256": "09f6ab7515316dc92c20f3d06ad1630fb5eed5b2724f672f2ce60cf96ab201c9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "surrogate_analysis",
+      "command": [
+        "python",
+        "examples/analyze_surrogate.py"
+      ],
+      "started_utc": "2026-11-11T09:59:45.483931+00:00",
+      "ended_utc": "2026-11-11T09:59:46.746417+00:00",
+      "elapsed_seconds": 1.2624934580235276,
+      "exit_code": 0,
+      "stdout": "surrogate_analysis.stdout.txt",
+      "stderr": "surrogate_analysis.stderr.txt",
+      "stdout_sha256": "1a249517a76cdf972c1fadbe4bb6373156865da45bd8c64bf45568b6dfebfd01",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "rerun_comparison",
+      "command": [
+        "python",
+        "examples/verify_rerun.py"
+      ],
+      "started_utc": "2026-11-11T09:59:46.747136+00:00",
+      "ended_utc": "2026-11-11T09:59:47.068871+00:00",
+      "elapsed_seconds": 0.32174120901618153,
+      "exit_code": 0,
+      "stdout": "rerun_comparison.stdout.txt",
+      "stderr": "rerun_comparison.stderr.txt",
+      "stdout_sha256": "ead4e59ecc254c7deb13d143c27d895148c82902a4b679fb38cc1d7f99458aa0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "package_versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "pandas": "2.2.3",
+    "sklearn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "delivered_source_snapshot": {
+    "captured_utc": "2026-11-11T10:13:19.113966+00:00",
+    "files_sha256": {
+      "src/flowbd_bo/benchmark.py": "4f9b0ee9d178a26d9b6d81e77118b726c7679f5fa14843b3b3d60b3852c97782",
+      "src/flowbd_bo/comsol.py": "ecc1f9077133127cad2fad9d419fc361a640d8186e16bb6c9b693edb4c147466",
+      "src/flowbd_bo/__init__.py": "9c7bc590141f1a2f685a64af21afa6ce3641d92e857ddc8318cf2392536667af",
+      "src/flowbd_bo/engine.py": "6cd72dd589937ea0f65e56469e0a965d74c73780b41e93683e0dcfa0b5c3c347",
+      "src/flowbd_bo/data.py": "78f3da873c8e502e55bad7d70568436319bc7d6dde2d3954d0adc436de89938c",
+      "src/flowbd_bo/validation.py": "b3ef11defa56d8ac86666d884962658c6c3a6fcf8fab4e7c09ea7dddb10e7e71",
+      "examples/verify_rerun.py": "c15df2202358aabc22d722435cf7f94f571dd0f0b63cfcbd0fd583a0e9e6292f",
+      "examples/benchmark.py": "abc866d4585b2a3a8c8e877587e6d49b2e65976d5913b193b4e3389f833f374a",
+      "examples/analyze_surrogate.py": "16627c0bfb7126180e309d54da22cd2042c577ebe761535aef7fbe34e19fd60e",
+      "examples/online_comsol.py": "21e72580639666f3da8851d2706ef8b307b9c386d3e10dfc25a7be0a4e07b660",
+      "examples/run_review.py": "c10ab44e223b0a71262d0a7d95a5b2cb79c33f88204209514d0ecb678323a60d",
+      "examples/replay.py": "57212c3badda0238c8520abe6bc41ce95bd206b382164e907826893e16d4a6d8",
+      "examples/validate_models.py": "37500a4a2ba2bb892fa9e9d0f2883f31f79bc28897c7b16095cd1e37e35fd949",
+      "examples/verify_reference.py": "04101b8f257ed0e6df08a6f8d1a2218bfa89af81e1574483320f124fb0546818",
+      "tests/test_engine.py": "621d05acba4daf9e761cf5cf5b770ac69ba6c87b6feadc26b72b9b549797f329",
+      "tests/test_comsol.py": "34de949c36664ec42d41242e2ee9d358ef580ac32c3bcd2feae20e4729203be6",
+      "data/raw/two_variables.csv": "a8a7ad0e658dadbb57b4567f5e7d02e3f352847154c5fa18db6b914555f03a19",
+      "data/raw/cumulative_efficiencies.tsv": "871aa041b7cfbc0cb25e1d3cee1c30febb20c316a047ba3f433a847b990c0f34"
+    }
+  }
+}

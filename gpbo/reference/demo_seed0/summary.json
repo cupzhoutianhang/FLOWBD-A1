@@ -1,0 +1,10 @@
+{
+  "mode": "unchanged archived-response replay",
+  "method": "GP-EI",
+  "seed": 0,
+  "evaluations": 120,
+  "best_efficiency_pct": 78.77479741,
+  "pool_best_for_scoring_pct": 78.77479741,
+  "simple_regret_pp": 0.0,
+  "new_COMSOL_solves": 0
+}

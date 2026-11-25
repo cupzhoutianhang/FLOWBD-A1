@@ -1,0 +1,21 @@
+{
+  "name": "coordinate_means",
+  "command": [
+    "python",
+    "examples/benchmark.py",
+    "--protocol",
+    "coordinate_means",
+    "--seeds",
+    "20",
+    "--workers",
+    "3"
+  ],
+  "started_utc": "2026-11-11T09:59:38.211942+00:00",
+  "ended_utc": "2026-11-11T09:59:41.752026+00:00",
+  "elapsed_seconds": 3.5400895829952788,
+  "exit_code": 0,
+  "stdout": "coordinate_means.stdout.txt",
+  "stderr": "coordinate_means.stderr.txt",
+  "stdout_sha256": "03a2e2e450a6a7f78a37bbbae35ad64481a9167c09c06895cc251d47cf185da6",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

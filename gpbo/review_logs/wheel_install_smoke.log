@@ -1,0 +1,54 @@
+$ python -m pip wheel --no-build-isolation --no-deps --wheel-dir /tmp/flowbd_v9_wheels .
+Processing ./.
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: flowbd-gpbo
+  Building wheel for flowbd-gpbo (pyproject.toml): started
+  Building wheel for flowbd-gpbo (pyproject.toml): finished with status 'done'
+  Created wheel for flowbd-gpbo: filename=flowbd_gpbo-0.1.1-py3-none-any.whl size=11201 sha256=06413e342a555609c73ec509d4a71e108a6dd45f1501db4adc1c987f8433576c
+  Stored in directory: /private/var/folders/50/l2cq6h0d2dn_ml6sys5481600000gn/T/pip-ephem-wheel-cache-y_9wp3cq/wheels/41/82/25/06dd3480c06f263735597ce2b8240f268bcddf7f16c5319a45
+Successfully built flowbd-gpbo
+
+$ python -m pip install --no-deps --target /tmp/flowbd_v9_installed /tmp/flowbd_v9_wheels/flowbd_gpbo-0.1.1-py3-none-any.whl
+Processing /tmp/flowbd_v9_wheels/flowbd_gpbo-0.1.1-py3-none-any.whl
+Installing collected packages: flowbd-gpbo
+Successfully installed flowbd-gpbo-0.1.1
+
+$ python -c import flowbd_bo; assert flowbd_bo.__file__.startswith('/tmp/flowbd_v9_installed/'); print('Installed wheel imported, version',flowbd_bo.__version__)
+Installed wheel imported, version 0.1.1
+
+$ python -m unittest discover -s tests -v
+test_cached_geometry_change_is_rejected (test_comsol.ComsolInterfaceTests.test_cached_geometry_change_is_rejected) ... ok
+test_explicit_units_geometry_and_cache (test_comsol.ComsolInterfaceTests.test_explicit_units_geometry_and_cache) ... ok
+test_millimetre_geometry_cannot_be_sent_as_metres (test_comsol.ComsolInterfaceTests.test_millimetre_geometry_cannot_be_sent_as_metres) ... ok
+test_model_change_is_rejected_on_resume (test_comsol.ComsolInterfaceTests.test_model_change_is_rejected_on_resume) ... ok
+test_nonscalar_or_nonfinite_is_logged_not_averaged (test_comsol.ComsolInterfaceTests.test_nonscalar_or_nonfinite_is_logged_not_averaged) ... ok
+test_placeholder_rejected_before_solver_start (test_comsol.ComsolInterfaceTests.test_placeholder_rejected_before_solver_start) ... ok
+test_unmapped_depth_is_rejected (test_comsol.ComsolInterfaceTests.test_unmapped_depth_is_rejected) ... ok
+test_wrong_unit_rejected (test_comsol.ComsolInterfaceTests.test_wrong_unit_rejected) ... ok
+test_acquisition_and_power_units (test_engine.IntegrityTests.test_acquisition_and_power_units) ... ok
+test_failed_checkpoint_replace_preserves_previous_state (test_engine.IntegrityTests.test_failed_checkpoint_replace_preserves_previous_state) ... ok
+test_invalid_tell_is_atomic_and_pending_is_enforced (test_engine.IntegrityTests.test_invalid_tell_is_atomic_and_pending_is_enforced) ... ok
+test_no_repeated_evaluations_and_exact_budget (test_engine.IntegrityTests.test_no_repeated_evaluations_and_exact_budget) ... ok
+test_resume_reproduces_next_batch (test_engine.IntegrityTests.test_resume_reproduces_next_batch) ... ok
+test_unobserved_values_cannot_affect_ask (test_engine.IntegrityTests.test_unobserved_values_cannot_affect_ask) ... ok
+test_unrequested_response_cannot_bypass_pending_batch (test_engine.IntegrityTests.test_unrequested_response_cannot_bypass_pending_batch) ... ok
+test_invalid_batch_and_empty_pool_are_rejected (test_engine.PreflightTests.test_invalid_batch_and_empty_pool_are_rejected) ... ok
+test_invalid_initial_ids_never_call_evaluator (test_engine.PreflightTests.test_invalid_initial_ids_never_call_evaluator) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.057s
+
+OK
+
+$ python examples/replay.py --method GP-EI --seed 0 --output generated/wheel_demo
+{
+  "mode": "unchanged archived-response replay",
+  "method": "GP-EI",
+  "seed": 0,
+  "evaluations": 120,
+  "best_efficiency_pct": 78.77479741,
+  "pool_best_for_scoring_pct": 78.77479741,
+  "simple_regret_pp": 0.0,
+  "new_COMSOL_solves": 0
+}

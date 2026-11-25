@@ -1,0 +1,39 @@
+{
+  "comparison": "protocol, seed, method and within-run query order; file-level method ordering is irrelevant",
+  "protocols": {
+    "main": {
+      "runs": 200,
+      "queries": 24000,
+      "all_candidate_choices_identical": true,
+      "max_response_difference_pp": 0.0,
+      "max_regret_difference_pp": 0.0
+    },
+    "large_initialization": {
+      "runs": 100,
+      "queries": 30000,
+      "all_candidate_choices_identical": true,
+      "max_response_difference_pp": 0.0,
+      "max_regret_difference_pp": 0.0
+    },
+    "coordinate_means": {
+      "runs": 100,
+      "queries": 12000,
+      "all_candidate_choices_identical": true,
+      "max_response_difference_pp": 0.0,
+      "max_regret_difference_pp": 0.0
+    },
+    "without_record_400": {
+      "runs": 100,
+      "queries": 12000,
+      "all_candidate_choices_identical": true,
+      "max_response_difference_pp": 0.0,
+      "max_regret_difference_pp": 0.0
+    }
+  },
+  "total_reproduced_query_rows": 78000,
+  "retrained_predictions": 4000,
+  "max_prediction_difference_pp": 0.0,
+  "recomputed_feature_contributions": 800,
+  "max_feature_contribution_difference_pp": 0.0,
+  "new_COMSOL_solves": 0
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+generated/
+*.mph
+*.mphbin
+*.log
+.DS_Store
+.env

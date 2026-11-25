@@ -1,0 +1,16 @@
+{
+  "records": 400,
+  "exact_descriptor_pairs": 329,
+  "duplicated_pairs": 25,
+  "records_at_duplicated_pairs": 96,
+  "model_scores_recomputed": 10,
+  "held_out_predictions_checked": 4000,
+  "optimizer_runs_checked": 500,
+  "query_responses_checked": 78000,
+  "paired_bootstrap_intervals_checked": 12,
+  "optimization_summary_rows_checked": 15,
+  "SHAP_max_additivity_error_pp": 1.4210854715202004e-14,
+  "source_sha256": "a8a7ad0e658dadbb57b4567f5e7d02e3f352847154c5fa18db6b914555f03a19",
+  "verification_scope": "stored numerical consistency; not independent validation of source COMSOL physics",
+  "new_COMSOL_solves": 0
+}

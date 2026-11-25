@@ -1,0 +1,21 @@
+{
+  "name": "large_initialization",
+  "command": [
+    "python",
+    "examples/benchmark.py",
+    "--protocol",
+    "large_initialization",
+    "--seeds",
+    "20",
+    "--workers",
+    "3"
+  ],
+  "started_utc": "2026-11-11T09:59:33.454636+00:00",
+  "ended_utc": "2026-11-11T09:59:38.211130+00:00",
+  "elapsed_seconds": 4.756502749980427,
+  "exit_code": 0,
+  "stdout": "large_initialization.stdout.txt",
+  "stderr": "large_initialization.stderr.txt",
+  "stdout_sha256": "382af5489e2b7c97db2f443a5a50fa0dfec31f996fadcf24c506af3c842d7e9d",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

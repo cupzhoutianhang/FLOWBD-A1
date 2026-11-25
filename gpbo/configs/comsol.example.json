@@ -1,0 +1,49 @@
+{
+  "model_path": "REPLACE_WITH_ACTUAL_MODEL.mph",
+  "cores": 1,
+  "study": null,
+  "parameters": {
+    "depth_mm": {
+      "name": "REPLACE_WITH_DEPTH_MM_PARAMETER",
+      "unit": "mm"
+    },
+    "width_mm": {
+      "name": "REPLACE_WITH_WIDTH_MM_PARAMETER",
+      "unit": "mm"
+    },
+    "spacing_mm": {
+      "name": "REPLACE_WITH_SPACING_MM_PARAMETER",
+      "unit": "mm"
+    }
+  },
+  "expressions": {
+    "discharge_v": {
+      "expression": "REPLACE_WITH_SCALAR_DISCHARGE_V",
+      "unit": "V",
+      "dataset": null,
+      "inner": null,
+      "outer": null
+    },
+    "charge_v": {
+      "expression": "REPLACE_WITH_SCALAR_CHARGE_V",
+      "unit": "V",
+      "dataset": null,
+      "inner": null,
+      "outer": null
+    },
+    "current_a": {
+      "expression": "REPLACE_WITH_SCALAR_CURRENT_A",
+      "unit": "A",
+      "dataset": null,
+      "inner": null,
+      "outer": null
+    },
+    "pumping_w": {
+      "expression": "REPLACE_WITH_SCALAR_PUMPING_W",
+      "unit": "W",
+      "dataset": null,
+      "inner": null,
+      "outer": null
+    }
+  }
+}

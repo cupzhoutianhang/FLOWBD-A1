@@ -1,0 +1,15 @@
+{
+  "name": "ten_model_training",
+  "command": [
+    "python",
+    "examples/validate_models.py"
+  ],
+  "started_utc": "2026-11-11T09:59:23.985656+00:00",
+  "ended_utc": "2026-11-11T09:59:26.269315+00:00",
+  "elapsed_seconds": 2.283664625021629,
+  "exit_code": 0,
+  "stdout": "ten_model_training.stdout.txt",
+  "stderr": "ten_model_training.stderr.txt",
+  "stdout_sha256": "c8f01583eb30e7b19f81f8c75fb064b8527da01cc3597f6799836a6a9d85d8fc",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "unit_tests",
+  "command": [
+    "python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "started_utc": "2026-11-11T09:59:21.793407+00:00",
+  "ended_utc": "2026-11-11T09:59:22.613102+00:00",
+  "elapsed_seconds": 0.8196995419857558,
+  "exit_code": 0,
+  "stdout": "unit_tests.stdout.txt",
+  "stderr": "unit_tests.stderr.txt",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "88eef12a3942cfe4421045dbc043c322159cb9b9fcc1deac0090998801d8899e"
+}

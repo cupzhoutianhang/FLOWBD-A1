@@ -1,0 +1,114 @@
+{
+  "purpose": "descriptive full-data model, separate from optimization",
+  "full_data_kernel": "1.06**2 * Matern(length_scale=[5, 0.0226], nu=2.5) + WhiteKernel(noise_level=0.0447)",
+  "mean_absolute_depth_contribution_pp": 0.013436199020134367,
+  "mean_absolute_utilization_contribution_pp": 1.7444390204885745,
+  "max_additivity_error_pp": 1.4210854715202004e-14,
+  "first_single_candidate_record_ids": {
+    "GP-EI": 399,
+    "GP-AL": 400
+  },
+  "kernel_optimization_schedule": [
+    {
+      "adaptive_batch": 1,
+      "observations_before_ask": 20,
+      "kernel_optimized": true
+    },
+    {
+      "adaptive_batch": 2,
+      "observations_before_ask": 25,
+      "kernel_optimized": false
+    },
+    {
+      "adaptive_batch": 3,
+      "observations_before_ask": 30,
+      "kernel_optimized": false
+    },
+    {
+      "adaptive_batch": 4,
+      "observations_before_ask": 35,
+      "kernel_optimized": false
+    },
+    {
+      "adaptive_batch": 5,
+      "observations_before_ask": 40,
+      "kernel_optimized": true
+    },
+    {
+      "adaptive_batch": 6,
+      "observations_before_ask": 45,
+      "kernel_optimized": false
+    },
+    {
+      "adaptive_batch": 7,
+      "observations_before_ask": 50,
+      "kernel_optimized": false
+    },
+    {
+      "adaptive_batch": 8,
+      "observations_before_ask": 55,
+      "kernel_optimized": false
+    },
+    {
+      "adaptive_batch": 9,
+      "observations_before_ask": 60,
+      "kernel_optimized": true
+    },
+    {
+      "adaptive_batch": 10,
+      "observations_before_ask": 65,
+      "kernel_optimized": false
+    },
+    {
+      "adaptive_batch": 11,
+      "observations_before_ask": 70,
+      "kernel_optimized": false
+    },
+    {
+      "adaptive_batch": 12,
+      "observations_before_ask": 75,
+      "kernel_optimized": false
+    },
+    {
+      "adaptive_batch": 13,
+      "observations_before_ask": 80,
+      "kernel_optimized": true
+    },
+    {
+      "adaptive_batch": 14,
+      "observations_before_ask": 85,
+      "kernel_optimized": false
+    },
+    {
+      "adaptive_batch": 15,
+      "observations_before_ask": 90,
+      "kernel_optimized": false
+    },
+    {
+      "adaptive_batch": 16,
+      "observations_before_ask": 95,
+      "kernel_optimized": false
+    },
+    {
+      "adaptive_batch": 17,
+      "observations_before_ask": 100,
+      "kernel_optimized": true
+    },
+    {
+      "adaptive_batch": 18,
+      "observations_before_ask": 105,
+      "kernel_optimized": false
+    },
+    {
+      "adaptive_batch": 19,
+      "observations_before_ask": 110,
+      "kernel_optimized": false
+    },
+    {
+      "adaptive_batch": 20,
+      "observations_before_ask": 115,
+      "kernel_optimized": false
+    }
+  ],
+  "new_COMSOL_solves": 0
+}

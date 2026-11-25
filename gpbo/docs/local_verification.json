@@ -1,0 +1,18 @@
+{
+  "package_version": "0.1.1",
+  "local_unit_tests_passed": 17,
+  "installed_wheel_verified": true,
+  "installed_wheel_demo_queries": 120,
+  "regenerated_runs": 500,
+  "regenerated_query_rows": 78000,
+  "all_query_choices_identical": true,
+  "retrained_predictions": 4000,
+  "max_prediction_difference_pp": 0.0,
+  "recomputed_feature_contributions": 800,
+  "max_feature_contribution_difference_pp": 0.0,
+  "new_COMSOL_solves": 0,
+  "COMSOL_interface_checks": "mocks only",
+  "MCP_server_included": false,
+  "remote_CI_executed": false,
+  "GitHub_uploaded": false
+}

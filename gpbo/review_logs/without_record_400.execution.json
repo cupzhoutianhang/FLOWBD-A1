@@ -1,0 +1,21 @@
+{
+  "name": "without_record_400",
+  "command": [
+    "python",
+    "examples/benchmark.py",
+    "--protocol",
+    "without_record_400",
+    "--seeds",
+    "20",
+    "--workers",
+    "3"
+  ],
+  "started_utc": "2026-11-11T09:59:41.752693+00:00",
+  "ended_utc": "2026-11-11T09:59:45.483259+00:00",
+  "elapsed_seconds": 3.7305695840041153,
+  "exit_code": 0,
+  "stdout": "without_record_400.stdout.txt",
+  "stderr": "without_record_400.stderr.txt",
+  "stdout_sha256": "09f6ab7515316dc92c20f3d06ad1630fb5eed5b2724f672f2ce60cf96ab201c9",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

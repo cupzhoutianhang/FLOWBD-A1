@@ -1,0 +1,22 @@
+test_cached_geometry_change_is_rejected (test_comsol.ComsolInterfaceTests.test_cached_geometry_change_is_rejected) ... ok
+test_explicit_units_geometry_and_cache (test_comsol.ComsolInterfaceTests.test_explicit_units_geometry_and_cache) ... ok
+test_millimetre_geometry_cannot_be_sent_as_metres (test_comsol.ComsolInterfaceTests.test_millimetre_geometry_cannot_be_sent_as_metres) ... ok
+test_model_change_is_rejected_on_resume (test_comsol.ComsolInterfaceTests.test_model_change_is_rejected_on_resume) ... ok
+test_nonscalar_or_nonfinite_is_logged_not_averaged (test_comsol.ComsolInterfaceTests.test_nonscalar_or_nonfinite_is_logged_not_averaged) ... ok
+test_placeholder_rejected_before_solver_start (test_comsol.ComsolInterfaceTests.test_placeholder_rejected_before_solver_start) ... ok
+test_unmapped_depth_is_rejected (test_comsol.ComsolInterfaceTests.test_unmapped_depth_is_rejected) ... ok
+test_wrong_unit_rejected (test_comsol.ComsolInterfaceTests.test_wrong_unit_rejected) ... ok
+test_acquisition_and_power_units (test_engine.IntegrityTests.test_acquisition_and_power_units) ... ok
+test_failed_checkpoint_replace_preserves_previous_state (test_engine.IntegrityTests.test_failed_checkpoint_replace_preserves_previous_state) ... ok
+test_invalid_tell_is_atomic_and_pending_is_enforced (test_engine.IntegrityTests.test_invalid_tell_is_atomic_and_pending_is_enforced) ... ok
+test_no_repeated_evaluations_and_exact_budget (test_engine.IntegrityTests.test_no_repeated_evaluations_and_exact_budget) ... ok
+test_resume_reproduces_next_batch (test_engine.IntegrityTests.test_resume_reproduces_next_batch) ... ok
+test_unobserved_values_cannot_affect_ask (test_engine.IntegrityTests.test_unobserved_values_cannot_affect_ask) ... ok
+test_unrequested_response_cannot_bypass_pending_batch (test_engine.IntegrityTests.test_unrequested_response_cannot_bypass_pending_batch) ... ok
+test_invalid_batch_and_empty_pool_are_rejected (test_engine.PreflightTests.test_invalid_batch_and_empty_pool_are_rejected) ... ok
+test_invalid_initial_ids_never_call_evaluator (test_engine.PreflightTests.test_invalid_initial_ids_never_call_evaluator) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.056s
+
+OK

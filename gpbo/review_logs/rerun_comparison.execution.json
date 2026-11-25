@@ -1,0 +1,15 @@
+{
+  "name": "rerun_comparison",
+  "command": [
+    "python",
+    "examples/verify_rerun.py"
+  ],
+  "started_utc": "2026-11-11T09:59:46.747136+00:00",
+  "ended_utc": "2026-11-11T09:59:47.068871+00:00",
+  "elapsed_seconds": 0.32174120901618153,
+  "exit_code": 0,
+  "stdout": "rerun_comparison.stdout.txt",
+  "stderr": "rerun_comparison.stderr.txt",
+  "stdout_sha256": "ead4e59ecc254c7deb13d143c27d895148c82902a4b679fb38cc1d7f99458aa0",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

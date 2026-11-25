@@ -1,0 +1,80 @@
+{
+  "version": "0.1.1",
+  "wheel": "flowbd_gpbo-0.1.1-py3-none-any.whl",
+  "wheel_sha256": "06413e342a555609c73ec509d4a71e108a6dd45f1501db4adc1c987f8433576c",
+  "steps": [
+    {
+      "command": [
+        "python",
+        "-m",
+        "pip",
+        "wheel",
+        "--no-build-isolation",
+        "--no-deps",
+        "--wheel-dir",
+        "/tmp/flowbd_v9_wheels",
+        "."
+      ],
+      "started_utc": "2026-11-11T10:02:32.435452+00:00",
+      "elapsed_seconds": 0.6645674580067862,
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "pip",
+        "install",
+        "--no-deps",
+        "--target",
+        "/tmp/flowbd_v9_installed",
+        "/tmp/flowbd_v9_wheels/flowbd_gpbo-0.1.1-py3-none-any.whl"
+      ],
+      "started_utc": "2026-11-11T10:02:33.100423+00:00",
+      "elapsed_seconds": 0.19187149999197572,
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python",
+        "-c",
+        "import flowbd_bo; assert flowbd_bo.__file__.startswith('/tmp/flowbd_v9_installed/'); print('Installed wheel imported, version',flowbd_bo.__version__)"
+      ],
+      "started_utc": "2026-11-11T10:02:33.292347+00:00",
+      "elapsed_seconds": 1.2312891249894165,
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "started_utc": "2026-11-11T10:02:34.523674+00:00",
+      "elapsed_seconds": 0.842427374998806,
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python",
+        "examples/replay.py",
+        "--method",
+        "GP-EI",
+        "--seed",
+        "0",
+        "--output",
+        "generated/wheel_demo"
+      ],
+      "started_utc": "2026-11-11T10:02:35.366176+00:00",
+      "elapsed_seconds": 0.8696623749856371,
+      "exit_code": 0
+    }
+  ],
+  "local_tests_passed": 17,
+  "installed_wheel_demo_queries_matched": 120,
+  "new_COMSOL_solves": 0
+}
