@@ -47,7 +47,7 @@ class ComsolInterfaceTests(unittest.TestCase):
         for bad in [np.array([1.,2.]),np.array([np.nan])]:
             model=Model();model.bad=bad;ev=self.evaluator(model)
             with self.assertRaises(ValueError):ev([0],self.table[['depth_mm','utilization']].to_numpy()[[0]])
-            self.assertEqual(json.loads((self.root/'log.jsonl').read_text().splitlines()[-1])['status'],'error')
+            self.assertEqual(json.loads((self.root/'log.jsonl').read_text(encoding='utf-8').splitlines()[-1])['status'],'error')
             self.assertFalse(ev.cache)
     def test_cached_geometry_change_is_rejected(self):
         ev=self.evaluator(Model());x=self.table[['depth_mm','utilization']].to_numpy();ev([0],x[[0]])
@@ -58,5 +58,11 @@ class ComsolInterfaceTests(unittest.TestCase):
         ev=self.evaluator(Model());ev([0],self.table[['depth_mm','utilization']].to_numpy()[[0]])
         (self.root/'test.mph').write_bytes(b'changed mock fixture')
         with self.assertRaises(ValueError):self.evaluator(Model())
+    def test_resume_reads_non_ascii_solver_errors(self):
+        class Failing(Model):
+            def solve(self,study):raise RuntimeError('网格€')
+        with self.assertRaises(RuntimeError):self.evaluator(Failing())([0],self.table[['depth_mm','utilization']].to_numpy()[[0]])
+        ev=self.evaluator(Model())
+        self.assertFalse(ev.cache)
 
 if __name__=='__main__':unittest.main()

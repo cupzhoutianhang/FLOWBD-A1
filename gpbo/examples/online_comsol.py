@@ -11,7 +11,7 @@ def main():
     p.add_argument('candidates',type=Path);p.add_argument('config',type=Path);p.add_argument('--check-config',action='store_true')
     p.add_argument('--output',type=Path,default=Path('generated/online'));p.add_argument('--initial',type=int,default=20)
     p.add_argument('--batch',type=int,default=5);p.add_argument('--budget',type=int,default=120);p.add_argument('--seed',type=int,default=0);p.add_argument('--resume',action='store_true')
-    a=p.parse_args();table=pd.read_csv(a.candidates);config=json.loads(a.config.read_text())
+    a=p.parse_args();table=pd.read_csv(a.candidates);config=json.loads(a.config.read_text(encoding='utf-8'))
     try:config=validate_configuration(table,config,a.config.parent)
     except (ValueError,KeyError,FileNotFoundError) as exc:p.error(str(exc))
     budget=positive_integer(a.budget,'budget');batch=positive_integer(a.batch,'batch')

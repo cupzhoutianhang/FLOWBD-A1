@@ -59,7 +59,7 @@ class ComsolEvaluator:
         self.fingerprint=hashlib.sha256((model_hash+json.dumps(self.config,sort_keys=True)).encode()).hexdigest()
         self.cache={}
         if self.log.exists():
-            for line in self.log.read_text().splitlines():
+            for line in self.log.read_text(encoding='utf-8').splitlines():
                 r=json.loads(line)
                 if r['fingerprint']!=self.fingerprint:raise ValueError('Existing log belongs to another model/configuration')
                 if r['status']=='ok':self.cache[int(r['candidate_index'])]=r

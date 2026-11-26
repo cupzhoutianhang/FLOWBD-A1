@@ -151,7 +151,7 @@ class PoolOptimizer:
 
     @classmethod
     def load(cls,path):
-        data=json.loads(Path(path).read_text());o=cls(data['features'],data['method'],data['seed'],data['kappa'],data['xi'])
+        data=json.loads(Path(path).read_text(encoding='utf-8'));o=cls(data['features'],data['method'],data['seed'],data['kappa'],data['xi'])
         o.observed={int(k):v for k,v in data['observed'].items()};o.pending=set(data['pending'])
         o.iteration=data['iteration'];o.rng.bit_generator.state=data['rng_state']
         if data.get('kernel_theta') is not None:
